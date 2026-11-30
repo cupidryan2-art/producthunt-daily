@@ -1,0 +1,243 @@
+{
+  "date": "2026-W48",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "source": "api",
+  "note": "",
+  "fetched_at": "2026-11-30T23:25:18+00:00",
+  "products": [
+    {
+      "rank": 1,
+      "official_rank": 1,
+      "id": "1329592",
+      "name": "Hub",
+      "slug": "hub-d3d2bb55-5f42-4355-98fe-d7e0b636a030",
+      "tagline": "Run 100 Claude Code or Codex sessions like 5",
+      "description": "Open-source dispatcher for Claude Code and Codex sessions. Write a goal in your browser or Telegram, a coordinator hands it to agents, and only the decisions come back. Self-hosted, Apache-2.0, on your own Claude or ChatGPT subscription. One-line install. Experimental: agents run without permission prompts.",
+      "votes": 437,
+      "comments": 166,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/SKCIVKZDKR5QGT",
+      "url": "https://www.producthunt.com/products/hub-20",
+      "maker_comments": [
+        "Hi again Product Hunt. We built Hub for our own AI agents. Why? One Claude Code or Codex session is a chat. Ten are a mess : which one is stuck, which one waits for you. We were doing a CTO's job by hand, for a team of robots. So we built a coordinator : you write to it in plain words, in the browser or in Telegram, and it brings you only the decisions. What it did for us: • 546 merged MRs since 20 September, rewriting our legacy backend • Pinamar, Argentina: patients book at the public hospital and 6 health centers through a system built on Hub. 86 doctors, real patients since late October • Jira: since September the same team closes many more tasks a month. Claude Code was in use before, so we can't separate the two Free, Apache-2.0, self-hosted, on your own Claude or ChatGPT subscription. Not affiliated with Anthropic or OpenAI. One-line install: https://usehub.dev One honest note: it's an experiment , and the agents don't ask permission. Treat Hub like a terminal on your machine and read SECURITY.md in the repo first. Tell us what breaks, and what still hurts when you run many agents.",
+        "Hey PH, Paul here. I kicked off Hub and run its development at Icons8. Quick backstory. A few months ago my laptop was choking on Claude Code: a dozen terminals open, and every few minutes I'd find one that had been waiting on me for an hour. I moved the sessions to a server, glued them together with scripts, and it fell apart fast. Stuck sessions, lost messages, me doing babysitting instead of work. In late September I threw that away and rebuilt it around three ideas: 1. The hub keeps the truth. Everything that happens lands in a journal, nobody guesses what a session is doing 2. I only see decisions. Agents do the work and ping me with a card when it really needs a yes: ship it, pay for it, touch prod 3. Same place everywhere. Browser on the laptop, browser on the phone, Telegram What surprised me is how it grew. Agents started running little teams of their own: split the job, hand pieces to executors, check what comes back. A second model pokes holes in big plans before anyone writes code. Codex runs next to Claude Code. My colleagues got their own hubs, the hubs talk to each other, and 18 of them have sent 533 pull requests. Most of that code came out of sessions inside Hub, we just made the calls. Today is no different: while we launch, agents are reviewing 7 PRs from a teammate and I'm answering cards from my phone. Free, Apache-2.0, runs on your own Mac, Linux or Windows box. One line to install, sign in to Claude or Codex, done. Rough edges are what I want to hear about most"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 2,
+      "official_rank": 2,
+      "id": "1326030",
+      "name": "Letter Visitors",
+      "slug": "letter-visitors",
+      "tagline": "See website visitors on your website itself",
+      "description": "Know who’s on your website: the people, their companies, and the AI agents reading your pages. See them on your own site, and replay their sessions.",
+      "votes": 421,
+      "comments": 65,
+      "topics": [
+        "Marketing",
+        "Developer Tools"
+      ],
+      "website": "https://www.producthunt.com/r/D6BRBNLRH7WD47",
+      "url": "https://www.producthunt.com/products/visitors",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 3,
+      "official_rank": 3,
+      "id": "1316202",
+      "name": "Motionflare",
+      "slug": "motionflare",
+      "tagline": "Turn your website into a stunning launch video in minutes",
+      "description": "Motionflare turns your website into a ready-to-share marketing video and brand film in minutes. Paste a URL and it uses your real product screenshots, logo, colors, and copy to create branded motion graphics with music and optional narration. Or switch to Film mode to generate a live-action commercial. Refine the result by chat and export in up to 4K.",
+      "votes": 354,
+      "comments": 50,
+      "topics": [
+        "Marketing",
+        "Artificial Intelligence",
+        "Video"
+      ],
+      "website": "https://www.producthunt.com/r/AM4QLKUSKUV34E",
+      "url": "https://www.producthunt.com/products/motionflare",
+      "maker_comments": [
+        "Hi Product Hunt, I’m Joey, the founder of Motionflare. Before this, I was an engineer at Google and Tesla, and co-founded two startups as CTO. Building the products was never the hard part. The launch video was. The first one took me a week of keyframes, and it still didn’t look like what I’d made. The alternative was an agency: about $10k and a few weeks for one video. So most founders I know skip it, and the video is the first thing to go. Marketing teams hit the same wall every week. Motionflare is the video team you couldn’t hire: your writer, designer, director, animator and editor. Paste your URL and it reads your site, writes the story, takes your real logo, colors, copy and screenshots, and animates the whole thing. You get a finished video in under 10 minutes, for $29 a month instead of $10k a video. It makes two kinds: Motion : motion graphics built from your brand, up to 90 seconds Film : a live-action style ad with people, voiceover and sound, 5 to 45 seconds, up to 4K No avatars, no stock footage. When something feels off, tell your editor in plain words and only that part changes . Then export in 1080p or 4K. Your first video is free to make and preview, no card needed . You shouldn't have to pay just to see if it looks right. It's also Black Friday week, so through Dec 1, Pro and Max are 50% off your first month . That's $14.50 instead of $29 for Pro. No code needed. The discount is applied at checkout."
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 4,
+      "official_rank": 4,
+      "id": "1329374",
+      "name": "MyClaw 3.0",
+      "slug": "myclaw-3-0",
+      "tagline": "Build an always-on AI team with shared memory",
+      "description": "MyClaw lets you build your own AI team with OpenClaw, Claude Code, Codex, Hermes Agent, Pi, and more. Give each teammate its own role, tools, skills, and choice of 50+ models, with shared memory across your team. Your agents run on always-on cloud computers, use your apps, access data, and handle recurring tasks even when you're offline. Assign work from the web, Slack, Telegram, or WhatsApp. No server setup or lock-in to a single AI provider.",
+      "votes": 347,
+      "comments": 62,
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Business"
+      ],
+      "website": "https://www.producthunt.com/r/I5P5AWTAYY2JLB",
+      "url": "https://www.producthunt.com/products/myclaw-3-0",
+      "maker_comments": [
+        "👋Hey Product Hunt! We're the team behind MyClaw. We built 3.0 around a simple idea. You should be able to give an AI teammate the same kind of brief you'd give a colleague, point them to the tools and files they need, and come back to work you can review. Start with a role like Researcher or Content Creator, give them a task, and let them keep working in the cloud while you step away. Take a look at the headphone campaign on our homepage. Say you're launching a product. You can give a design teammate the brief, then pass the poster to your Content Creator as a reference for the launch email. The demo shows the two pieces side by side, so you can see how the visuals and copy fit together. What's one task you'd hand to an AI teammate this week, and what would you need back before you'd call it done?"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 5,
+      "official_rank": 5,
+      "id": "1286312",
+      "name": "overads.io",
+      "slug": "overads-io",
+      "tagline": "Marketing and GTM that run while you sleep",
+      "description": "overads runs marketing and GTM for founders, end to end. Describe a job once and it becomes a workflow that runs every week. It writes, designs and schedules posts for Instagram, Facebook, LinkedIn, X and Pinterest. It watches your Meta and Google ads, and you can pause a campaign or move a budget right from chat. GTMgenie runs your outbound on email and LinkedIn. Nothing goes out without your yes. One plan, $59/month.",
+      "votes": 343,
+      "comments": 45,
+      "topics": [
+        "Productivity",
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/RYHZG45LWOJYSW",
+      "url": "https://www.producthunt.com/products/overads-io",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 6,
+      "official_rank": 6,
+      "id": "1331908",
+      "name": "Voice Cursor",
+      "slug": "voice-cursor",
+      "tagline": "Speak to your computer. It handles the rest",
+      "description": "Voice Cursor is a voice interface for your computer. It turns speech into clean, formatted text, lets you edit by voice, fills in saved details, and learns from your spelling corrections. With Action Mode, say what you want done, and Voice Cursor will work out the steps, carry them out across your connected apps, and show you the result.",
+      "votes": 349,
+      "comments": 72,
+      "topics": [
+        "Productivity",
+        "Writing",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/LSZGQIHIANAIL3",
+      "url": "https://www.producthunt.com/products/voice-cursor",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 7,
+      "official_rank": 7,
+      "id": "1316236",
+      "name": "RetainIQ",
+      "slug": "retainiq-3",
+      "tagline": "Know which customers need attention, why & what to do next",
+      "description": "RetainIQ shows B2B SaaS teams which customers need attention, why, and what to do next, ranked by revenue at risk. Every recommendation comes with the evidence behind it, so your team can act with confidence. Recover prioritizes failed payments. Retain shows churn evidence and confidence. Reactivate finds dormant customers worth contacting. Start free for 15 days, no credit card.",
+      "votes": 332,
+      "comments": 45,
+      "topics": [
+        "Customer Success",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/4EFEO3FCBSLOOW",
+      "url": "https://www.producthunt.com/products/retainiq-2",
+      "maker_comments": [
+        "Hi Product Hunt, I’m Chintamani, founder of RetainIQ . While speaking with SaaS founders, Customer Success leaders and RevOps teams at B2B and subscription businesses, I kept hearing the same thing. They already have product analytics, CRM activity, health scores and support tickets. Churn still arrives as a surprise. The hard part is not seeing the data. It is knowing which account needs attention first, why, and what to do next. That's where RetainIQ comes in. Three flows Recover : failed-payment priorities and recommended recovery actions Retain : retention evidence, confidence and recommended interventions Reactivate : dormant-customer opportunities and relevant outreach Here's what has changed since June: One revenue-aware decision layer across Recover, Retain and Reactivate, with evidence, confidence and recommended next actions Daily Revenue Risk Brief to surface the highest-impact customer decisions automatically Account → Team → User intelligence so teams can see whether an adoption problem is isolated or broader RetainIQ Assistant for drafting and reviewing outreach while keeping humans in control of every action Reactivate outcome tracking using verified payment evidence to identify customers who returned Stronger ingestion and decision safeguards , including provenance, compatibility checks and regression testing A rebuilt SaaS churn model now running in production A redesigned product experience and public Product Roadmap Get started for free at retainiqplatform.com Any feedback and support is super appreciated. 🙏 I’d especially love to hear from Customer Success, RevOps and SaaS operators: When an account starts showing signs of risk, what would you need to see before trusting a recommended next action?"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403；retainiqplatform.com: 正文过短（可能靠 JavaScript 渲染）"
+    },
+    {
+      "rank": 8,
+      "official_rank": 8,
+      "id": "1324531",
+      "name": "Gauth Personal Study Agent",
+      "slug": "gauth-personal-study-agent",
+      "tagline": "An AI study agent that remembers where you struggle",
+      "description": "Gauth Personal Study Agent connects the questions you snap, the quizzes you take, and the topics you study into one ongoing picture of how you learn. Instead of starting from scratch each session, it spots the gap behind a mistake, builds a short daily plan around it, and adjusts that plan when you miss a review or master a topic early. Practice comes as flashcards, guided step-by-step walkthroughs, and quizzes, with topic mastery and streaks to show progress. Built into the Gauth app.",
+      "votes": 320,
+      "comments": 54,
+      "topics": [
+        "Android",
+        "Education",
+        "Artificial Intelligence",
+        "Online Learning"
+      ],
+      "website": "https://www.producthunt.com/r/UYCH2W5E56E2XN",
+      "url": "https://www.producthunt.com/products/gauth-ai-course",
+      "maker_comments": [
+        "Excited to hunt Gauth Personal Study Agent today. Most AI study apps, Gauth included until now, are reactive: you ask, it answers, and the next session starts from zero. Personal Study Agent connects the questions you snap, your quiz results, and your study tasks into one memory of how you learn, and then acts on it. What stood out: Spots the gap behind a mistake and adds a quick drill before your next quiz Gives you a short list of what to study today Re-plans automatically when you miss a review or master a topic early, while keeping your exam date fixed Mixes flashcards, guided step-by-step walkthroughs, and quizzes Shows topic mastery and streaks, so progress is visible It lives inside the Gauth app on iOS and Android, so the questions you already ask feed straight into it. Curious to hear from students and parents: what would make an AI study agent genuinely useful for you?"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 9,
+      "official_rank": 9,
+      "id": "1320041",
+      "name": "distribution.dev",
+      "slug": "distribution-dev",
+      "tagline": "Advertise to developers on many sites with one campaign",
+      "description": "Anyone can build a product now, so the hard part is getting people to see it. distribution.dev is an ad network for developers, built by the publishers themselves: daily.dev and DEV (dev.to), together among the largest developer content platforms in the world. You set up one campaign and it runs on many developer sites at once, with ads made to fit in on each one.",
+      "votes": 309,
+      "comments": 32,
+      "topics": [
+        "Marketing",
+        "Advertising",
+        "Developer Tools"
+      ],
+      "website": "https://www.producthunt.com/r/FLP2CUVR6YHJZC",
+      "url": "https://www.producthunt.com/products/distribution-dev",
+      "maker_comments": [
+        "Anyone can build now. Distribution is the moat. I've contributed to launching 500+ developer-first products here. So, when @nimrodkramer pitched me @distribution.dev , it instantly clicked. When 2 of the largest dev content platforms in the world, @ daily.dev and dev.to , join forces to build an ad network, it makes it the best place for dev tools to grow. If you want to crack the code of dev marketing, this is the formula. Launch on Product Hunt, run ads with distribution.dev ."
+      ],
+      "website_resolved": "https://distribution.dev/",
+      "website_text": "The ad network for developers | distribution.dev Skip to content distribution .dev Menu Advertisers Agencies Publishers Log in Explore my options Reach developers in dev communities The developer ad network run by the publishers themselves. Built by daily.dev and DEV (dev.to), together among the largest developer content platforms in the world. Explore my options Ask AI about us ChatGPT Claude Perplexity Brands that already advertise with our publishers Advertisers Reach developers where they read and build Agencies One buy for every devtool client Publishers Earn from your developer audience The network More developers. One buy. 50M+ ad impressions a month across the network Millions of developers reached each month 1 campaign across every publisher Every month, across the network Reach across the network Dev sites Newsletters AI chat Coding agents A sunrise of rays from one campaign: ad impressions across the whole network, every month. One campaign Be there when they read, and when they build. Developers decide twice: when they read about a problem, and when they build the fix. One campaign puts your ad in both moments, across three kinds of placement. 84% of developers use or plan to use AI tools in their development process. Stack Overflow Developer Survey Where they read Where they build kernelnotes.dev/maya/preview-databases Kernel Notes Search posts / Write services: postgres: image: postgres:17 Maya Chen 6 min read Follow Preview databases for every pull request #postgres #devops #ci We gave every preview deploy its own Postgres. Here's the GitHub Actions setup, the seed scripts, and what it costs per month. 214 38 Save Halyard halyard.dev Branch your Postgres like you branch code A full copy of your database for every pull request. Try Halyard free Sponsored halyard.dev More from Kernel Notes Seeding test data without fixtures Why our CI takes 4 minutes pgvector in production Your ad Where they read Sites and docs Beside the articles, docs and threads developers keep coming back to. 9:41 #212: Postgres 18, branching and pgvector tips Inbox Devfeed Weekly to me · 8:02 AM Devfeed Weekly Issue 212 Brought to you by Halyard Branch your Postgres like you branch code A full database for every pull request, gone when it merges. Try it free Good morning. Postgres 18 is out, and this week is about what it changes in your CI. Postgres 18 is out. Async I/O, virtual columns and faster upgrades. Your ad Where they read Newsletters In an inbox developers invited a publisher into, one sponsor per issue. New chat Today Preview DB per PR Flaky Jest timers Rust lifetimes in traits Yesterday Terraform state lock Redis vs Postgres queue Askbase Askbase 4 How do I give each preview deploy its own database? Create a database branch for each preview environment, seed it from a snapshot, and drop it when the pull request closes: # .github/workflows/preview.yml on: pull_request jobs: db: steps: - run: ./scripts/branch-db.sh $PR Sponsored Why this ad? Halyard: instant Postgres branches Spin up a database per pull request in seconds. halyard.dev Learn more Ask a follow-up… Your ad Where they build AI chats and agents One labeled card after the answer, in the chat and agents they work in. See the publishers in the network How we work together More of what works, every month. Your goal stays fixed. Every month we learn which placements and headlines work, and the next plan puts more behind them. Every month brings you closer to your goal. 1 Set the goal Who you want to reach, and what counts as a win. 2 Approve the plan Every placement named, with its price. 3 Go live Your ads, native on every surface. 4 Read and refine See what worked, and move budget to it. Each month's report shapes the next plan, so results keep climbing toward your goal. What you get Clarity before you spend Who you can reach, and what it costs. No surprises Every placement and price, approved by you. Nothing to manage Your ads adapted, checked and paced for you. Budget that follows results Clicks you can trust, and more behind what works. Buying for clients? Agencies get the same plan and report for each client. How it works for agencies Why now Anyone can build a product now. Getting developers to see it is the hard part. Building got easy, so distribution became the moat. Developers read on independent sites and newsletters, and now choose tools inside AI chats and coding agents. Reaching them one publisher at a time is slow. New places to reach Developers you don't reach yet read on other sites, newsletters and tools. → We add them next to what you already buy. One buy for small publishers Each one has its own contract, specs, invoice and report. → One order, one invoice, one report for all of them. AI placements, in early access Developers choose tools inside AI chats and coding agents. → Ask to add them to your plan while they are in early access. Built differently One campaign. Every publisher in the network. One newsletter reaches one audience. One campaign with us reaches many developer publishers at once, narrowed to the topics you choose. See the network Publishers one buy reaches distribution .dev One newsletter 1 publisher One developer site 1 publisher One community 1 publisher On reaching developers, on the Stack Overflow podcast “The best way to drive adoption … is to get developers to actually use your stuff, and become advocates and champions for it.” Mike Swift Co-founder and CEO, Major League Hacking A DEV community event Get started Start small. Grow what works. Tell us who you want to reach. We'll suggest a first campaign that fits your budget, then help you grow it as the results come in. Not ready to talk? Preview your ad on every surface or see the network . Talk to us A short call about what you're launching and who it's for. Start with one placement or many Grow the plan when you see results No minimum term Explore my options Pick a time. No finished brief needed. Earn with us Publisher? Get paid for the dev",
+      "website_status": "ok"
+    },
+    {
+      "rank": 10,
+      "official_rank": 10,
+      "id": "1323240",
+      "name": "Airbot",
+      "slug": "airbots",
+      "tagline": "The AI chief of staff that texts you first",
+      "description": "Most AI assistants wait for you to ask. Airbot texts you first. It checks the conversations, meetings, and customer updates spread across email, Slack, your calendar, and CRM, then brings you only the priorities that matter. Behind every message is work already prepared: a drafted response, a meeting brief, a booking, or a CRM change. Approve what should happen directly in WhatsApp or iMessage. Airbot helps founders and lean teams stay on top of work without living in their notifications.",
+      "votes": 310,
+      "comments": 66,
+      "topics": [
+        "Productivity",
+        "Sales",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/EGSFSGAVXJ7PGU",
+      "url": "https://www.producthunt.com/products/airbots",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    }
+  ]
+}

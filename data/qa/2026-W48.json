@@ -1,0 +1,486 @@
+{
+  "stats": {
+    "date": "2026-W48",
+    "analyzed": 7,
+    "passed": 7,
+    "failed": 0,
+    "revised": 1,
+    "avg_score": 89.6,
+    "tokens": 103866,
+    "usd": 0.03386,
+    "seconds": 168.2,
+    "models": {
+      "review:deepseek-flash": {
+        "calls": 9,
+        "cache_hit": 4608,
+        "cache_miss": 24272,
+        "output": 28289,
+        "usd": 0.020628024
+      },
+      "analysis:deepseek-flash": {
+        "calls": 9,
+        "cache_hit": 10368,
+        "cache_miss": 19100,
+        "output": 17229,
+        "usd": 0.013233503999999998
+      }
+    },
+    "incomplete": ""
+  },
+  "report_check": [],
+  "products": {
+    "Hub": {
+      "terms_autofixed": [
+        "Agent"
+      ],
+      "score": 86,
+      "must_fix": [],
+      "unclear": [
+        "学生做出 MVP 需要 → “MVP”未做任何解释，零基础读者不知道指最小可用产品。",
+        "再用统计检验（如 Mann-Whitney U 检验）比较高峰与非高峰的时长分布 → 该检验是什么、为什么用它、结果如何解读都没解释，只给了名称。",
+        "最后画 24 小时双轴图展示 → “双轴图”未说明是哪两个轴、为什么需要两个纵轴。"
+      ],
+      "relabel": [
+        {
+          "quote": "过一会儿你发现其中一个已经卡了一小时，一直在等你回答“这个文件要不要删”。你根本不知道哪个在干活、哪个在等你，只能挨个窗口翻 [已知]。",
+          "reason": "资料原文只说“a dozen terminals open, and every few minutes I'd find one that had been waiting on me for an hour”以及“which one is stuck, which one waits for you”；“等你回答‘这个文件要不要删’”和“挨个窗口翻”是分析自行添加的具体情节，资料中没有依据，不应标 [已知]（可改为 [推测] 或去掉引号内的臆想对白）。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://docs.anthropic.com/en/docs/claude-code": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://platform.openai.com/docs": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 1,
+        "dataset_url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+        "method": "耗时与流程分析",
+        "question": "按小时统计纽约出租车的并发行程数与单次行程时长，哪些时段的调度吞吐最紧张、行程延迟最长？",
+        "relevance": "Hub 的协调器要把大量并发 agent 会话排队、分发并只回传需要人决策的结果，正对应出租车行程调度中按小时管理并发行程数、行程耗时与吞吐瓶颈的流程分析。",
+        "fields": "纽约出租车行程：上下车时间地点、距离、车费、小费"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "把一堆 AI 编程会话集中管起来，只把需要你拍板的事送到你面前"
+      }
+    },
+    "Letter Visitors": {
+      "again": {
+        "date": "2026-11-23",
+        "name": "Letter Visitors"
+      }
+    },
+    "Motionflare": {
+      "again": {
+        "date": "2026-11-23",
+        "name": "Motionflare"
+      }
+    },
+    "MyClaw 3.0": {
+      "terms_autofixed": [
+        "F1"
+      ],
+      "score": 79,
+      "must_fix": [
+        "候选集规则只写了“按得分取前 N 个答案”，但没说被采纳答案不在这前 N 个里时怎么处理：这类问题要么被剔除，要么单独统计，否则 Hit@3 的分母会混进必然失败的样本，两个方法的对比也会失真。建议在 A 段写明“剔除采纳答案不在候选集中的问题”，并在报告中给出被剔除问题的数量"
+      ],
+      "unclear": [
+        "随机排序下 Hit@3 的理论值等于平均的 3 除以候选答案数 → 表述含糊且容易算错：应是“对每个问题取 min(3, N_i)/N_i 再对所有问题求平均”，不是先把候选数取平均再去除 3",
+        "（统计检验 p<0.05） → 零基础读者不知道 p 值是什么、0.05 代表什么，需要一句话解释“p 值表示纯属偶然出现这种提升的概率”"
+      ],
+      "relabel": [
+        {
+          "quote": "产品形态：网页端为主，也可以从 Slack、Telegram、WhatsApp 派活 [已知]",
+          "reason": "资料只说可以从网页、Slack、Telegram、WhatsApp 分派任务，没有说“以网页端为主”，这是额外推断"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.org/details/stackexchange": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 1,
+      "first_draft": {
+        "score": 74,
+        "issues": [],
+        "must_fix": [
+          "“预期目标：被采纳答案进入前 3 的比例从随机 baseline 的约 20% 提升到 50% 以上”——这里的 20% 是没有依据编出的数字：随机排序下“top-3 命中”的概率等于 3 除以该问题的候选答案数，如果平均每个问题有 5 个答案，随机水平就是 60%，20% 只在平均约 15 个候选答案时才成立。应改成先在选定的子站上实测随机排序的命中率及每个问题的答案数分布，写进报告，而不是先假定一个数；同时说明候选集是如何截取的（例如每个问题只取前 N 个答案）。",
+          "建议在 T/R 中把“随机排序水平”和“TF-IDF baseline”分开写清：目标提升是对随机还是对 TF-IDF 而言，否则结果无法验证。"
+        ],
+        "unclear": [
+          "“同时用 F1（兼顾查得准和查得全的综合分）衡量排序质量” → F1 是分类指标，用在排序上必须先定义什么算“检索到”（例如是否只取前 3 个）以及“相关”如何判定，否则读者和评分者都无法知道这个分数怎么算出来；建议改为说明“取 top-3 作为预测集计算 P@3/R@3/F1”，或直接换成更直观的命中率和 MRR。",
+          "“目标是把被采纳答案排进前 3 的比例，从 baseline（用来对比的基准成绩）的随机排序水平提升到 50% 以上”与 A 部分“用 TF-IDF 算相似度作为 baseline”矛盾 → 读者不清楚提升的参照到底是随机排序还是 TF-IDF，需要明确写成两个参照：随机排序和 TF-IDF，并分别给出目标。"
+        ],
+        "relabel": [
+          {
+            "quote": "行业趋势：AI 产品正从“聊天框”走向“能持续干活的助手”，并且强调不绑定单一模型供应商 [已知]。",
+            "reason": "资料只说 MyClaw 支持 50+ 模型、不锁定单一 AI 供应商以及云端常开运行；“AI 产品正从聊天框走向能持续干活的助手”是关于行业整体趋势的判断，原始资料中找不到任何依据，应标 [推测]。",
+            "note": ""
+          }
+        ]
+      },
+      "plan": {
+        "rank": 4,
+        "dataset_url": "https://archive.org/details/stackexchange",
+        "method": "推荐或检索排序",
+        "question": "在选定的一个小型 StackExchange 子站中，给定问题，用标题、标签和正文相似度对候选答案排序，能否让被采纳答案排到更前面？",
+        "relevance": "MyClaw 的团队共享记忆本质是为每个任务检索最相关的历史知识与队友产出，对应问答社区里为问题检索并排序最有用答案的思路。",
+        "fields": "各问答社区全量帖子：标题、正文、标签、得分、时间、采纳答案（选小型子站）"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "给 AI 分角色、配工具、共享记忆，让它在云端替你持续干活"
+      }
+    },
+    "overads.io": {
+      "terms_autofixed": [],
+      "score": 92,
+      "must_fix": [],
+      "unclear": [
+        "再用统计检验（类别字段用卡方检验、数值字段用 t 检验或 Mann-Whitney 检验）筛特征 → 卡方检验、t 检验、Mann-Whitney 检验这三个术语对零基础读者没有任何解释，也没有说清它们各自判断什么（组间比例是否有差异、均值/分布是否有差异），思路出现了跳跃。一句话补一句这个检验在做什么。"
+      ],
+      "relabel": [
+        {
+          "quote": "谁在用：资料写的是“founders（创始人）”，结合功能看，更具体地说是**没有专职营销人员、自己又要管产品又要管获客的小团队创始人** [已知]。",
+          "reason": "资料只写了“runs marketing and GTM for founders”，提到 founders；“没有专职营销人员”“自己又要管产品又要管获客”“小团队”都是分析者的推断，资料中找不到依据，不应标 [已知]（可改为 [推测]）。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://developers.facebook.com/docs/marketing-apis": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://developers.google.com/google-ads/api/docs/start": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://github.com/PrefectHQ/prefect": {
+          "status": "ok",
+          "code": 200,
+          "repo": "PrefectHQ/prefect",
+          "stars": 24263,
+          "pushed_at": "2026-11-30",
+          "stale": false
+        },
+        "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 5,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+        "method": "转化漏斗与分群",
+        "question": "网站会话的浏览页数、页面停留时间、跳出率和流量来源中，哪些特征最能区分最终购买与未购买的会话，并可将会话分成几类转化倾向人群？",
+        "relevance": "overads.io 要监控广告带来的流量效果并决定加预算还是暂停，对应按会话行为判断哪些流量真正走向购买、值得继续投放的转化漏斗与分群思路。",
+        "fields": "网站会话：浏览页数、停留、跳出率、流量来源、是否购买"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "帮创业者在睡觉时自动发帖、盯广告、发开发信的营销助手"
+      }
+    },
+    "Voice Cursor": {
+      "terms_autofixed": [
+        "聚类"
+      ],
+      "score": 88,
+      "must_fix": [],
+      "unclear": [
+        "使聚类结果与真实类别的 Adjusted Rand Index 高于随机分组 baseline (用来对比的基准成绩) 的 0 附近水平 → 未解释 ARI（调整兰德指数）是什么、0 代表什么，零基础读者无法理解这个指标。",
+        "对每帧提取梅尔频谱统计量等声学特征后取平均 → 未解释“梅尔频谱”和“统计量”指什么，属于未解释的术语。",
+        "用数据自带标签计算 ARI 和簇纯度作为评价 → “簇纯度”首次出现且未定义（后文只在括号里定义了“主导”），读者不知道它如何计算。",
+        "用无监督方法才能避免标签泄漏 → “标签泄漏”未解释，零基础读者无法理解为什么用聚类才能回答可分性。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://platform.openai.com/docs/guides/speech-to-text": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://platform.openai.com/docs/guides/function-calling": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://github.com/karolpiczak/ESC-50": {
+          "status": "ok",
+          "code": 200,
+          "repo": "karolpiczak/ESC-50",
+          "stars": 1913,
+          "pushed_at": "2024-03-20",
+          "stale": true
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 6,
+        "dataset_url": "https://github.com/karolpiczak/ESC-50",
+        "method": "聚类分群",
+        "question": "对 5 秒环境音频提取声学特征后，无监督聚类能否把 2000 条片段按声音事件类别（如狗叫、键盘声）分成有意义的簇？",
+        "relevance": "Voice Cursor 的语音接口要把一段段短口语映射到有限的命令或文本类别，ESC-50 把短音频片段归到 50 个声音事件类别，是同样的“短音频片段到有限类别”问题，可先用聚类检验类别可分性。",
+        "fields": "环境声音：2000 条 5 秒音频，50 类各 40 条（含狗叫，没有情绪标签）"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "对着电脑说话，它把语音变成整理好的文字并帮你操作软件"
+      }
+    },
+    "RetainIQ": {
+      "terms_autofixed": [
+        "回归"
+      ],
+      "score": 97,
+      "must_fix": [],
+      "unclear": [
+        "后端：资料只提到数据接入与回归（用已知因素预测一个数值的方法）测试等工程实践 → 此处的“回归测试”是软件工程里的 regression testing（改完代码后重跑既有测试，确保没有改坏原有功能）；分析却把它解释成统计意义上的回归分析，这会让零基础读者完全误解。建议改为“回归测试（每次改代码后自动重跑已有测试，确认没把原有功能弄坏）”"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://docs.streamlit.io": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 7,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset",
+        "method": "留存/流失预测",
+        "question": "在电信流失数据中，通话时长、投诉次数、套餐类型和客户价值等特征如何预测流失，哪些高价值客户应优先干预？",
+        "relevance": "RetainIQ 的核心是把“该关注谁、为什么、下一步做什么”按收入风险排序，对应电信数据里用可解释特征预测流失并按客户价值排出干预优先级。",
+        "fields": "电信客户流失：通话时长、投诉、套餐、客户价值、是否流失"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "帮订阅制软件公司找出哪些客户要跑、为什么、先救谁"
+      }
+    },
+    "Gauth Personal Study Agent": {
+      "again": {
+        "date": "2026-11-23",
+        "name": "Gauth Personal Study Agent"
+      }
+    },
+    "distribution.dev": {
+      "terms_autofixed": [
+        "Agent",
+        "回归"
+      ],
+      "score": 91,
+      "must_fix": [],
+      "unclear": [
+        "“并给出各因素的系数方向与显著性” → “显著性/统计显著”未作任何解释，零基础读者不知道它指对系数做统计检验、判断效应是否可能只是随机波动。",
+        "“系数解释与稳健性检查” → “稳健性检查”是术语且未解释，读者不知道它指换样本、换设定后结论是否依然成立。",
+        "“可提用作者历史等控制变量、做分组比较来减少混淆” → “控制变量”“混淆（变量）”未解释，零基础读者无法理解这句话在讲什么。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://hn.algolia.com/api": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 9,
+        "dataset_url": "https://hn.algolia.com/api",
+        "method": "回归与因素解释",
+        "question": "Hacker News 帖子的发布时间、标题词数、作者历史等因素中，哪些能解释帖子点数与评论数的差异？",
+        "relevance": "distribution.dev 要在多个开发者站点上一次性投放并优化曝光，对应分析开发者社区中内容在什么时间、什么标题形式下获得最多互动，用来指导投放排期与文案。",
+        "fields": "Hacker News 搜索：标题、点数、评论数、时间、作者（无话题标签）"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "把开发者产品广告一次性投到多个开发者常看的网站上"
+      }
+    },
+    "Airbot": {
+      "terms_autofixed": [],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "「用指定数据集的短信文本，构造词频、长度等特征做二分类，区分 spam 与 ham」 → ham 是数据集的标签行话（正常短信），全文反复使用却从未解释，零基础读者不知道“ham”指什么，建议首次出现时写成“spam（垃圾/推广短信）与 ham（正常短信）”。",
+        "「通过固定随机种子划分训练/测试集、重复三次取平均来测量」 → “随机种子”未解释，且“为什么固定种子才能保证三次实验可比”这一步跳过了，零基础读者看不出逻辑，建议补一句‘固定划分方式让每次实验用同一批训练/测试数据，结果才可比较’。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.ics.uci.edu/dataset/228/sms+spam+collection": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://developers.google.com/gmail/api": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 10,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+        "method": "文本分类",
+        "question": "用短信文本的词频、长度等特征做二分类区分 spam 与 ham，准确率如何，哪些词最能指示需要处理的消息？",
+        "relevance": "Airbot 只把真正需要你决策的消息推到前面、过滤掉通知噪音，对应把收件箱里的“待处理”与“噪音”分开的文本过滤与优先级识别思路。",
+        "fields": "短信文本，标签为垃圾/正常"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "一个会主动发消息提醒你、还替你先干好活的 AI 助理"
+      }
+    }
+  }
+}
