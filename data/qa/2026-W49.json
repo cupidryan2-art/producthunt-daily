@@ -1,0 +1,631 @@
+{
+  "stats": {
+    "date": "2026-W49",
+    "analyzed": 10,
+    "passed": 10,
+    "failed": 0,
+    "revised": 1,
+    "avg_score": 93.0,
+    "tokens": 142867,
+    "usd": 0.04655,
+    "seconds": 134.8,
+    "models": {
+      "review:deepseek-flash": {
+        "calls": 12,
+        "cache_hit": 6400,
+        "cache_miss": 34767,
+        "output": 36647,
+        "usd": 0.02722245
+      },
+      "analysis:deepseek-flash": {
+        "calls": 12,
+        "cache_hit": 9088,
+        "cache_miss": 31739,
+        "output": 24226,
+        "usd": 0.019323714
+      }
+    },
+    "incomplete": ""
+  },
+  "report_check": [],
+  "products": {
+    "hiCreator": {
+      "terms_autofixed": [],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "Q2 回答方向：轻度用户历史少，可更多依赖电影类型/标签的内容特征而非协同信号 → “协同信号”是推荐系统术语，零基础读者不知道指什么，需用一句话解释（如“其他相似用户的历史评分”）。",
+        "Q2 回答方向：……并讨论冷启动的取舍 → “冷启动”未解释，应补一句“新用户几乎没有历史评分时如何推荐”。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://grouplens.org/datasets/movielens/": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 1,
+        "dataset_url": "https://grouplens.org/datasets/movielens/",
+        "method": "推荐或检索排序",
+        "question": "能否用用户历史评分、电影类型和标签为给定用户生成 Top-N 电影候选，并比较不同用户活跃度下的排序效果？",
+        "relevance": "把品牌找达人时“受众-内容匹配并排序候选”的思路迁移为基于用户历史偏好与内容标签的候选推荐排序。",
+        "fields": "电影评分：用户、电影、评分、时间、类型、标签"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "输入商品链接，AI 帮你找达人、谈价格、签合同、付款"
+      }
+    },
+    "Rook for Agent Assurance": {
+      "terms_autofixed": [],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "对异常长的时长做截尾并单独报告剔除比例 → “截尾”是统计术语，零基础读者不知道是把极端值截到某个分位点还是直接删除，需一句话说明做法及对结论的影响",
+        "对改派次数分组做非参数检验 → “非参数检验”未解释（不是 t 检验、不假设正态分布），且此处未说明分组依据与检验目的；术语首次出现处应加一句白话解释"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://owasp.org/www-project-top-10-for-large-language-model-applications/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://atlas.mitre.org/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://www.npmjs.com/": {
+          "status": "blocked",
+          "code": 403
+        },
+        "https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 2,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log",
+        "method": "耗时与流程分析",
+        "question": "不同优先级工单的改派次数与从开单到解决的耗时之间有何关系，哪些状态路径耗时最长？",
+        "relevance": "把测试 AI agent 动作后核验工单状态与记录变更的思路迁移为对事故工单状态流转和耗时路径的追踪。",
+        "fields": "IT 事故工单流水：状态变更、优先级、改派次数、开单与解决时间"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "给会动手改数据的 AI 助手做“实操考试”，查它到底改对了没有"
+      }
+    },
+    "SoduWork": {
+      "terms_autofixed": [
+        "Agent"
+      ],
+      "score": 84,
+      "must_fix": [
+        "计划的规模不现实：连续 6 小时的 GH Archive 全量事件约上百万条，账号—仓库二部网络的节点可达数万级，而用 networkx 等库计算中介中心性在这种规模上基本跑不完（第 7–9 天的任务会做不成）。建议在 A（Action）里明确降规模的方案：按仓库或按分钟抽样，只保留活跃度前 N 的账号子图，或改用近似中介中心性（k 采样）和图数据库/igraph 实现；并在 T（Task）里写清最终网络规模和抽样比例。"
+      ],
+      "unclear": [
+        "“构建账号—仓库二部网络” → 面向零基础读者，“二部网络（bipartite graph）”是未解释的术语，读者不知道它指“账号和仓库两类节点、连边表示该账号在该仓库有事件”这一结构。",
+        "“目标是用度中心性与中介中心性两个指标排出前 50 名枢纽账号” → “度中心性”“中介中心性”两个术语没有解释，零基础读者无法理解它们分别衡量“连接数量”还是“处在他人最短路径上的桥接程度”，而后者恰是“枢纽/交接者”的核心。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/mdiri-ai/SoduWork": {
+          "status": "ok",
+          "code": 200,
+          "repo": "mdiri-ai/SoduWork",
+          "stars": 10276,
+          "pushed_at": "2026-12-07",
+          "stale": false
+        },
+        "https://www.gharchive.org/": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 3,
+        "dataset_url": "https://www.gharchive.org/",
+        "method": "网络/关系分析",
+        "question": "在连续几小时的 GitHub 事件流中，账号与仓库构成的协作网络里哪些账号是跨仓库交接或评审的枢纽？",
+        "relevance": "把任务在人-AI 之间交接与人工检查点的思路迁移为事件流中的账号-仓库协作交接网络分析。",
+        "fields": "GitHub 公开事件流水：事件类型、账号、仓库、时间（体量大，只取几小时到几天）"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "让 AI 像同事一样领任务干活，每一步都留证据、等人签字才算完成"
+      }
+    },
+    "Wellows 2.0": {
+      "terms_autofixed": [],
+      "score": 97,
+      "must_fix": [],
+      "unclear": [
+        "模型用带季节项的简单时间序列方法（如季节性 ARIMA 或指数平滑）→ 零基础读者不知道 ARIMA / 指数平滑是什么、为什么适合小时级浏览量数据，建议各加一句白话解释（如“ARIMA 用过去若干小时的值与误差外推，季节项用来复现每天的周期”）。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://platform.openai.com/docs": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://dumps.wikimedia.org/other/pageviews/readme.html": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 4,
+        "dataset_url": "https://dumps.wikimedia.org/other/pageviews/readme.html",
+        "method": "时间序列预测",
+        "question": "对单页面每小时浏览量做时间序列建模，能否预测未来 24 小时浏览趋势并识别引用热度衰减的页面？",
+        "relevance": "把追踪 AI 引用是否持续（stickiness）迁移为页面浏览热度的时序持续性与衰减识别。",
+        "fields": "维基百科每小时页面浏览量：语言、页面、次数"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "帮品牌盯着自己在 AI 回答里有没有被提到、被引用，并告诉你该改哪"
+      }
+    },
+    "finerd split": {
+      "terms_autofixed": [
+        "Agent"
+      ],
+      "score": 97,
+      "must_fix": [],
+      "unclear": [
+        "构建“作者—论文”二部图 → “二部图”是图论术语，未对零基础读者解释，读者不知道它指作者和论文两类节点、只在两者之间连边。建议补一句说明。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://core.telegram.org/bots/api": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://docs.openalex.org/": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 5,
+        "dataset_url": "https://docs.openalex.org/",
+        "method": "网络/关系分析",
+        "question": "在作者-论文合著网络中，按合作强度分摊每篇论文的引用贡献后，哪些作者或机构获得最多分摊引用？",
+        "relevance": "把群聊里“一笔共享支出如何在多人间分摊”迁移为合著论文引用贡献在作者网络中的分摊与结算。",
+        "fields": "学术论文：引用数、机构、主题、合作关系"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "在群聊里说一句“我付了多少钱”，它就自动记账并算出谁该还谁"
+      }
+    },
+    "Obvious": {
+      "terms_autofixed": [
+        "Agent",
+        "Prompt"
+      ],
+      "score": 86,
+      "must_fix": [],
+      "unclear": [
+        "目标是把调整后 R² 做到 0.3 以上，并给出各因素的系数方向与显著性（p<0.05）→ R²（决定系数）和 p 值是什么、为何 0.3/0.05 是门槛，均未解释，零基础读者看不懂。",
+        "检查残差与共线性 → 残差、共线性两个统计术语未做任何解释或类比。",
+        "讨论遗漏变量偏差 → \"遗漏变量偏差\"未解释，读者不知其含义及为何相关。"
+      ],
+      "relabel": [
+        {
+          "quote": "痛点有多痛：资料称 AI 写代码已经很快，瓶颈转移到了\"敢不敢发\"，说明这是高频且卡住交付的环节 [已知]。",
+          "reason": "资料只说\"AI made writing code fast\"、\"Shipping it with confidence is still the hard part\"，并未说明该环节出现\"高频\"；\"高频\"属于无依据的自我添加。"
+        }
+      ],
+      "relabel_applied": 0,
+      "relabel_missed": [
+        "痛点有多痛：资料称 AI 写代码已经很快，瓶颈转移到了\"敢不敢发\"，说明这是高频且卡住交付的环节 [已知]。"
+      ],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://platform.openai.com/docs/guides/evals": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://huggingface.co/datasets/openai/openai_humaneval": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 6,
+        "dataset_url": "https://huggingface.co/datasets/openai/openai_humaneval",
+        "method": "回归与因素解释",
+        "question": "题目提示长度和参考解长度能在多大程度上解释单元测试代码规模（测试用例数量或字符数）？",
+        "relevance": "把每次代码变更都要附带测试证据的思路迁移为分析编程题复杂度与所需测试证明规模的关系。",
+        "fields": "164 道 Python 编程题：题干、参考解、单元测试"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "让 AI 帮你写代码，还附上测试和风险证据供你审核"
+      }
+    },
+    "Fere AI 2.0": {
+      "terms_autofixed": [],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "“目标是把测试集 RMSE……降低至少 15%，并分别报告注册用户与临时用户的 MAE，给出哪个群体误差更小的结论” → 此处前后不一致：如果模型只预测“下一小时总租借量”，就无法从单一总量预测里得到注册用户和临时用户各自的误差。需补一句说明：要么分别对 casual、registered 建模（或做两个预测头），要么用总量模型加拆解规则，否则读者会感到逻辑跳步。",
+        "“特征重要性” → 零基础读者不知道这是什么。建议加一句解释，例如“模型认为哪些特征（如小时、天气）对预测贡献最大”；并说明只有树模型或回归模型才直接提供该指标。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 7,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+        "method": "时间序列预测",
+        "question": "用历史小时租借量、天气和节假日特征预测下一小时总租借量，并按注册与临时用户分别评估误差，哪个群体更可预测？",
+        "relevance": "把交易 agent 用历史数据回测策略迁移为对租借需求做滚动回测式时序预测与分群误差评估。",
+        "fields": "共享单车每小时租借量：时间、天气、节假日、注册/临时用户"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "挑一个 AI 交易助手，充钱进去，它替你 24 小时买卖股票和加密货币"
+      }
+    },
+    "Mira": {
+      "terms_autofixed": [],
+      "score": 92,
+      "must_fix": [],
+      "unclear": [
+        "跨会话还能用 @ 把上下文交接给下一个助手 [已知] → 零基础读者不知道“@”在这里指什么操作，需要一句话说明是“用 @ 引用上一段会话的记录/文件，让新助手接上上下文”"
+      ],
+      "relabel": [
+        {
+          "quote": "资料里 maker 说他们小团队 60 天用 Mira 自己迭代了 792 个版本，说明核心用户就是这类高频写代码的人 [已知]",
+          "reason": "“60 天 792 个版本”在资料里有依据，但这只能说明 maker 团队自用强度高，资料并未说明购买或使用的核心用户群体是谁；“核心用户就是这类高频写代码的人”是推论，不能标 [已知]（应改为 [推测]）"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://docs.anthropic.com": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://platform.openai.com/docs": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://modelcontextprotocol.io": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://survey.stackoverflow.co/": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 1,
+      "first_draft": {
+        "score": 73,
+        "issues": [],
+        "must_fix": [
+          "⑥ Action 里写“薪资做区间取中值并剔除异常值”，但 Stack Overflow 问卷的薪资字段（CompTotal / ConvertedCompYearly）是受访者自填的单个数值，并不是区间，没有中值可取。应改为：直接使用数值列，剔除明显异常值（如 0、极端高值）或做对数变换，必要时按国家或币种分组后比较；同时说明该字段为自报数据。"
+        ],
+        "unclear": [
+          "“群数用肘部法确定” → 未解释肘部法是什么，零基础读者不知如何“确定群数”。",
+          "“然后用卡方检验比较各群学习方式分布，用 Kruskal-Wallis 检验比较薪资差异” → 未说明这两个检验分别适用于分类变量和偏态连续变量，读者不知道为何薪资不能也用卡方。",
+          "“并用轮廓系数评估聚类质量，目标 ≥0.25” → 轮廓系数的含义和 0.25 属于好还是差未解释。",
+          "“在报告里列出检验统计量、p 值和效应量” → 效应量是什么、为什么 p 值之外还要报它，未作解释。"
+        ],
+        "relabel": []
+      },
+      "plan": {
+        "rank": 8,
+        "dataset_url": "https://survey.stackoverflow.co/",
+        "method": "聚类分群",
+        "question": "按常用工具组合与 AI 使用态度对开发者聚类，各群在薪资和学习方式上有何差异？",
+        "relevance": "把多模型多工具工作台面向不同开发者工作流做用户分群迁移为工具使用与 AI 态度聚类。",
+        "fields": "开发者年度问卷：工具使用、薪资、学习方式、AI 使用态度"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "一个让多个人工智能助手同时帮你干活、你只管拍板的工作台"
+      }
+    },
+    "Otari by Mozilla AI": {
+      "terms_autofixed": [],
+      "score": 92,
+      "must_fix": [],
+      "unclear": [
+        "用日志模板提取（如 Drain 算法或按固定词位切分）把每条日志归到模板 → Drain 是具体算法名称，零基础读者不知道它具体做什么，前后也没有一句解释（如“一种按日志结构做聚类、自动归纳出模板的算法”）。"
+      ],
+      "relabel": [
+        {
+          "quote": "资料说它兼容 OpenAI 和 Anthropic 的接口格式，所以现有代码改个地址就能接。[已知]",
+          "reason": "资料只说提供“OpenAI- and Anthropic-compatible API”，并未保证现有代码只需改地址即可接入；“改个地址就能接”是额外推断，不是资料里的说法。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/mozilla-ai/otari": {
+          "status": "ok",
+          "code": 200,
+          "repo": "mozilla-ai/otari",
+          "stars": 1082,
+          "pushed_at": "2026-12-07",
+          "stale": false
+        },
+        "https://platform.openai.com/docs/api-reference": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://github.com/logpai/loghub": {
+          "status": "ok",
+          "code": 200,
+          "repo": "logpai/loghub",
+          "stars": 2938,
+          "pushed_at": "2026-12-07",
+          "stale": false
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 9,
+        "dataset_url": "https://github.com/logpai/loghub",
+        "method": "异常检测",
+        "question": "用系统日志模板频率与时间窗口特征做异常检测，能否在异常标签上区分故障时段并作为网关故障切换触发信号？",
+        "relevance": "把 AI 网关按请求日志做 guardrail 与 fallback 监控迁移为日志异常检测触发故障切换。",
+        "fields": "系统日志：多种真实系统的日志文本，部分带异常标签"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "给 AI 助手统一接模型和工具、管权限和花费的中间层"
+      }
+    },
+    "CreateOS Sandbox OSS": {
+      "terms_autofixed": [
+        "API",
+        "Docker"
+      ],
+      "score": 100,
+      "must_fix": [],
+      "unclear": [],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/firecracker-microvm/firecracker": {
+          "status": "ok",
+          "code": 200,
+          "repo": "firecracker-microvm/firecracker",
+          "stars": 38402,
+          "pushed_at": "2026-12-07",
+          "stale": false
+        },
+        "https://docs.docker.com/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 10,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+        "method": "对照比较与假设检验",
+        "question": "工作日与周末的家庭总有功功率及三个分区用电量是否存在显著差异？",
+        "relevance": "把沙箱按负载时段暂停计费迁移为对家庭用电峰谷和分区负载差异的假设检验。",
+        "fields": "家庭用电：每分钟功率、电压、三个分区用电量"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "给 AI 助手一块安全隔离的临时工作空间，用完能暂停省算力钱"
+      }
+    }
+  }
+}

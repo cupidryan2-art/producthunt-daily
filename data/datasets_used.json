@@ -17,5 +17,17 @@
     "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset",
     "https://hn.algolia.com/api",
     "https://archive.ics.uci.edu/dataset/228/sms+spam+collection"
+  ],
+  "2026-W49": [
+    "https://grouplens.org/datasets/movielens/",
+    "https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log",
+    "https://www.gharchive.org/",
+    "https://dumps.wikimedia.org/other/pageviews/readme.html",
+    "https://docs.openalex.org/",
+    "https://huggingface.co/datasets/openai/openai_humaneval",
+    "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+    "https://survey.stackoverflow.co/",
+    "https://github.com/logpai/loghub",
+    "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption"
   ]
 }
