@@ -1,0 +1,247 @@
+{
+  "date": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "source": "api",
+  "note": "",
+  "fetched_at": "2026-12-15T07:41:05+00:00",
+  "products": [
+    {
+      "rank": 1,
+      "official_rank": 1,
+      "id": "1344231",
+      "name": "Buffy by Freebuff",
+      "slug": "buffy-by-freebuff",
+      "tagline": "Your 100% free, unlimited personal AI assistant",
+      "description": "Buffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done. Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more. Buffy is available on iOS/Android, web, and desktop. Check out Buffy at freebuff.com",
+      "votes": 628,
+      "comments": 212,
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Vibe coding"
+      ],
+      "website": "https://www.producthunt.com/r/RD6EF55BQSF572",
+      "url": "https://www.producthunt.com/products/freebuff-2",
+      "maker_comments": [
+        "Hey Product Hunt, Sam from the Freebuff team! Today we are launching Buffy, the free personal assistant built into Freebuff. Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. Because Buffy lives inside Freebuff, he can delegate complex tasks for you. He starts the chats (using our own completely free Freebuff coding agent, or your own Claude Code or Codex), watches them, answers their questions where he can, and messages you when they land. Buffy also handles the rest of your life: he books a table, orders a gift once you approve the payment, sends you important updates from your email/calendar every morning, and more. He connects to Gmail, Calendar, Slack, Notion, Linear and thousands more. You might be wondering what the differences between Buffy and other personal agents like Grok Bot or Muse are. For one - we're completely free and unlimited, powered by non-intrusive ads! Yes there is no catch, it really is free! Two - Buffy is a lot more powerful and seamless to use. We've built all the complicated tooling for you for doing things like shopping and even booking reservations in a single click. Best of all, Buffy is built right into Freebuff - this means it can go beyond light personal tasks and build using our powerful coding harness or even your own Claude Code, Antigravity, or Codex subs! We also have an extremely polished mobile and desktop app experience. Enjoy Buffy and we're happy to answer any questions down below! Try Buffy here!",
+        "Excited to share Buffy with all our friends on Product Hunt!!! 💪 Buffy uses it’s own computer to shop online, book reservations, and manage your life. It can also delegate tasks to your coding agents and orchestrate projects. On top of that, it's proactive! So you'll never miss another deadline, Slack thread, or Amazon order. Our vision for Buffy is to build a revolutionary consumer interface for AI, and make it 100% free and unlimited. If you're excited about AI, you have to try it out!"
+      ],
+      "website_resolved": "https://freebuff.com/",
+      "website_text": "Freebuff: One free AI for everything Skip to content We’re launching Buffy, a free and unlimited personal assistant, on Product Hunt Buffy is live on Product Hunt Upvote Buffy Products Buffy An assistant that gets things done Code A coding agent on every device Chat Answers, docs, sheets and slides Website Builder Describe a site and publish it Docs How every part works Advertise Community Is it free? Try Freebuff Try Freebuff One free AI for everything Download Download for mobile Or continue on web Unlimited AI for all your life. Automate your life, ship code, ask questions. Buffy An assistant that orders dinner, books trips and answers email, and texts you when it’s done. Buffy get me tacos for tonight Delivered Code A coding agent on your desktop, phone and terminal that writes, runs and tests your code. Fix the flaky auth test The auth test fails about one run in five Chat Ask anything and get an answer, or a doc, sheet or deck you can edit and share. Home battery market Research the home battery market and make me a deck Buffy gets it done. Dinner ordered, trips booked, emails answered. Meet Buffy A Shop Hey, I’m Buffy Ship from anywhere. A coding agent on your desktop, phone and terminal. Explore Code A Code Chat Fix the flaky auth test New chat New project Search Projects acme-web Fix the flaky auth test Dark mode toggle Rate limit the webhook What can I help build? Ask anything. Get a doc, sheet or deck back. Explore Chat A Code Chat Weekend in Lisbon New chat Search Chats Weekend in Lisbon Home battery market Budget for the move Projects acme-web How can I help? Free and unlimited. On every device you own. Download Download for mobile Or continue on web How is this completely free? Buffy Code Chat Website Builder Is it free? Docs Blog Advertise Store Terms Privacy",
+      "website_status": "ok"
+    },
+    {
+      "rank": 2,
+      "official_rank": 2,
+      "id": "1351243",
+      "name": "Bond",
+      "slug": "bond-721",
+      "tagline": "The AI manager for your work",
+      "description": "Never worry about forgetting something at work again. Bond automatically turns your emails, Slack messages, and meeting notes into one prioritized to-do list that updates itself throughout the day. From preparing you for meetings to drafting follow-ups and delegating tasks to AI agents or team members, Bond takes the mental load of managing work off your plate.",
+      "votes": 567,
+      "comments": 46,
+      "topics": [
+        "Email",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/7YMQ3OX44BLXCB",
+      "url": "https://www.producthunt.com/products/bond-12",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 3,
+      "official_rank": 3,
+      "id": "1305582",
+      "name": "Kilo Desktop",
+      "slug": "kilo-desktop",
+      "tagline": "Run coding agents side by side in one window",
+      "description": "The agent behind 10T+ tokens a month, now a desktop app for code and data. 500+ models at provider rates, or one running on your laptop. Plus, native access to Anaconda's 19,000 vetted packages and model catalog.",
+      "votes": 460,
+      "comments": 95,
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Developer Tools"
+      ],
+      "website": "https://www.producthunt.com/r/CSKUZKRD7DA4VC",
+      "url": "https://www.producthunt.com/products/kilocode",
+      "maker_comments": [
+        "The agent behind 10T+ tokens/mo is now a desktop app for code and data. 500+ models, 0 markup. 100% open source. View source code: github.com/kilo-org/kilo-desktop Download here: kilo.ai/desktop Let's go!"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 4,
+      "official_rank": 4,
+      "id": "1350899",
+      "name": "Solid",
+      "slug": "solid-10",
+      "tagline": "Autonomymaxxing your business.",
+      "description": "Start autonomymaxxing your business with AI agents. Solid is AI automation for small businesses and teams. Hand Solid the jobs that keep sucking away your time, for a fraction of a human employee's salary. Its autonomous AI agents work in your apps with high agency. They fix what breaks and take the work as far as it can go without supervision. Build your own AI agents with no code. Or book a free call: our team builds your custom AI agents, sets them up securely, and stays on to support you.",
+      "votes": 397,
+      "comments": 32,
+      "topics": [
+        "YouTube"
+      ],
+      "website": "https://www.producthunt.com/r/MCQTXXL3CHZWSF",
+      "url": "https://www.producthunt.com/products/solid-3",
+      "maker_comments": [
+        "We're a team from MIT and Berkeley, and we've raised $6M to give AI agents real autonomy, so they take work off your plate instead of just answering questions. When we launched here in September, Solid was a tool: give an agent a job, and it gets its own computer, accounts and budget to finish it. Thank you for making it #1 Product of the Day. Then I noticed more and more small business owners using it. They could see what agents could do for them, but I kept hearing the same questions: How do I set this up? Is it ready for a business like mine? Is it secure enough? What if we get hacked? Fair questions. Most small businesses don't have a tech team to answer them. We found the fastest way to answer them is to be more hands-on - build it with you. Book a free call and tell us what keeps sucking away your time. We open a private workspace for your team and ours, set up your agents together, and show you how everything works. Once they're running, we stay on to support you. On security, each agent can get its own accounts and virtual cards, so it never needs yours. You set its budget, decide what needs your approval, and see everything it did and every dollar it spent. This is the time for AI. Every business should be autonomy-maxxing, not just the ones with a tech team. If that feels a bit scary, that's normal. You don't need to be an AI expert or have it all figured out. Just book a free call, and we'll figure it out together."
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 5,
+      "official_rank": 5,
+      "id": "1355028",
+      "name": "Claude Duet",
+      "slug": "claude-duet-3",
+      "tagline": "Proactive AI agent for work",
+      "description": "Make room for your best work with Claude Duet. It's a proactive agent that comes to you first. Throughout the day, it checks connected tools like your email and calendar and picks up tasks before you ask. It has its own computer in the cloud, so it can keep working while you're away. Now out of research preview and available as a standalone app in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "votes": 406,
+      "comments": 31,
+      "topics": [
+        "Messaging",
+        "Artificial Intelligence",
+        "Bots"
+      ],
+      "website": "https://www.producthunt.com/r/VCVVGHYYKJ5L4S",
+      "url": "https://www.producthunt.com/products/claude",
+      "maker_comments": [
+        "Whoah I didn't know @pablostanley was working on this! hero! legend! Duet has felt like a pretty natural extension of Claude so far - I use Claude Code heavily. My one request which I know is probably not super possible...it would be awesome to get competitive restaurant reservations w/ Duet! Pro Tip: this isn't original but...try connecting gmail and asking it to make you some money - it recovered a fair amount of unclaimed funds almost immediately!"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 6,
+      "official_rank": 6,
+      "id": "1338612",
+      "name": "Altertable",
+      "slug": "altertable",
+      "tagline": "The agentic platform that puts your company data to work",
+      "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.",
+      "votes": 360,
+      "comments": 111,
+      "topics": [
+        "Developer Tools",
+        "Database",
+        "SDK"
+      ],
+      "website": "https://www.producthunt.com/r/KW7LJOPS65CTLO",
+      "url": "https://www.producthunt.com/products/altertable",
+      "maker_comments": [
+        "The @Algolia mafia alters back. The search company first launched here in the early days and, when employee #1 @sylvainutard reached out, it felt like a full-circle moment. Many adjectives could define @Altertable.ai . Modern, agent-first, scalable (built on top of @DuckDB )... For me, the one adjective that stands out most is crafted . Not just thoughtful, crafted. The first-time experience is stellar, the attention to detail is insane. It's rare enough these days to be worth mentioning. Try it: altertable.ai S/O for the great work ?makers, I have one more product for my list of beautifully crafted developer tools .",
+        "Building Altertable with the team in the agentic era has been a blast! We've taken on challenges we wouldn't have dared to tackle just a few years ago. I use Altertable across all my open-source projects to track usage and on the products I build at Hardflip Studio to monitor, explore data, and build data apps . From product events to server logs and spans, I'm constantly delighted by how Altertable proactively keeps me one step ahead of my users. Stoked to build a product I love using every day!"
+      ],
+      "website_resolved": "https://altertable.ai/",
+      "website_text": "The Agentic Data Platform All your data, for everyone. Each source you add gives your team, apps, and AI agents more context to answer questions about your business. Altertable can be your data warehouse or connect to the systems you already use. Use your agent Help me evaluate Altertable Copied. Paste it into your agent. PostgreSQL MySQL MongoDB Snowflake Google BigQuery Databases & warehouses Query in place Storage & Federation Engine Always-on AI Agents Shared knowledge Access control SQL HTTP API MCP People · SQL & BI (Slack) Agents · MCP & tasks (Cousteau, Claude and OpenAI) Your data, working 24/7 You’ve spent years collecting data. Put it to work. Business records, product events, and system logs usually live in separate tools. Altertable brings them into one lakehouse so agents can investigate changes before you ask. Watch overview Federation engine Query across the systems you keep. With federated SQL, a single query can join accounts in Postgres, subscriptions in Snowflake, and traces stored in Altertable. Your teams and agents share the same metric definitions, code context, and access rules. Ingest & federate Context lakehouse SQL federation DuckDB Parquet PUSH FEDERATE PUSH FEDERATE PUSH FEDERATE Analytical SQL engine Always-on agents Analyze, monitor, and notify Shared knowledge Definitions, context, memories track ('Page Viewed', {path:'/pricing'}) identify (usr_8f2a, {plan:'pro'}) track ('Cart Viewed') track ('Checkout Completed', {plan:'pro'}) track ('Purchase Completed', {amount:99}) identify (usr_8f2a, {plan:'pro'}) track ('Dashboard Viewed') track ('Query Run Submitted') track ('Insight Viewed') identify (usr_3c91, {plan:'free'}) track ('Sign Up Form Submitted') track ('Plan Upgraded', {plan:'pro'}) track ('File Exported') track ('Ask Agent Message Sent') track ('Command Selected') track ('Scroll Depth', {25}) track ('Page Viewed', {path:'/pricing'}) identify (usr_8f2a, {plan:'pro'}) track ('Cart Viewed') track ('Checkout Completed', {plan:'pro'}) 2024-05-18 12:30:48 INFO listen… 2024-05-18 12:30:49 INFO otel… 2024-05-18 12:30:50 WARN lag=82ms 2024-05-18 12:30:51 INFO flush… 2024-05-18 12:30:52 ERROR timeout 2024-05-18 12:30:53 INFO retry… 2024-05-18 12:30:54 WARN cache… 2024-05-18 12:30:55 INFO parquet 2024-05-18 12:30:56 INFO scan… 2024-05-18 12:30:57 ERROR df=… 2024-05-18 12:30:58 WARN query… 2024-05-18 12:30:59 INFO check… trace_id=df2fc… span 2024-05-18 12:31:00 INFO commit… 2024-05-18 12:31:01 WARN retry=2 2024-05-18 12:31:02 INFO ack… 2024-05-18 12:31:03 ERROR 5xx… 2024-05-18 12:31:04 INFO ingest 2024-05-18 12:30:48 INFO listen… 2024-05-18 12:30:49 INFO otel… 2024-05-18 12:30:50 WARN lag=82ms 2024-05-18 12:30:51 INFO flush… track ('Page Viewed', {path:'/pricing'}) identify (usr_8f2a, {plan:'pro'}) track ('Cart Viewed') track ('Checkout Completed', {plan:'pro'}) track ('Purchase Completed', {amount:99}) identify (usr_8f2a, {plan:'pro'}) track ('Dashboard Viewed') track ('Query Run Submitted') track ('Insight Viewed') identify (usr_3c91, {plan:'free'}) track ('Sign Up Form Submitted') track ('Plan Upgraded', {plan:'pro'}) track ('File Exported') track ('Ask Agent Message Sent') track ('Command Selected') track ('Scroll Depth', {25}) track ('Page Viewed', {path:'/pricing'}) identify (usr_8f2a, {plan:'pro'}) track ('Cart Viewed') track ('Checkout Completed', {plan:'pro'}) 2024-05-18 12:30:48 INFO listen… 2024-05-18 12:30:49 INFO otel… 2024-05-18 12:30:50 WARN lag=82ms 2024-05-18 12:30:51 INFO flush… 2024-05-18 12:30:52 ERROR timeout 2024-05-18 12:30:53 INFO retry… 2024-05-18 12:30:54 WARN cache… 2024-05-18 12:30:55 INFO parquet 2024-05-18 12:30:56 INFO scan… 2024-05-18 12:30:57 ERROR df=… 2024-05-18 12:30:58 WARN query… 2024-05-18 12:30:59 INFO check… trace_id=df2fc… span 2024-05-18 12:31:00 INFO commit… 2024-05-18 12:31:01 WARN retry=2 2024-05-18 12:31:02 INFO ack… 2024-05-18 12:31:03 ERROR 5xx… 2024-05-18 12:31:04 INFO ingest 2024-05-18 12:30:48 INFO listen… 2024-05-18 12:30:49 INFO otel… 2024-05-18 12:30:50 WARN lag=82ms 2024-05-18 12:30:51 INFO flush… stripe → customers hubspot → contacts postgres → orders salesforce → accounts s3 → events zendesk → tickets shopify → orders google_ads → campaigns stripe → customers hubspot → contacts postgres → orders stripe → customers hubspot → contacts postgres → orders salesforce → accounts s3 → events zendesk → tickets shopify → orders google_ads → campaigns stripe → customers hubspot → contacts postgres → orders POST /append POST /upload POST /query POST /append?table=events POST /upload?mode=create POST /query POST /upload?mode=append GET /query/:query-uuid POST /append POST /upload POST /query POST /append?table=events SQL SELECT e.user_id, l.error_code, a.plan FROM events e JOIN logs l ON e.session_id = l.session_id JOIN accounts a ON e.user_id = a.user_id WHERE e.event = 'checkout' ; 98.76GB scanned Cache hot 0.7s SELECT e.user_id, c.email, o.total FROM events e JOIN customers c ON e.user_id = c.id JOIN mysql.orders o ON o.user_id = c.id WHERE e.event = 'purchase' ; 14.62GB scanned Cache hot 0.4s SELECT u.email, o.total, c.plan FROM postgres.users u JOIN mysql.orders o ON o.user_id = u.id JOIN customers c ON c.user_id = u.id WHERE c.plan = 'pro' ; 2.18GB scanned Cache hot 0.2s SELECT o.id, e.event, a.arr FROM s3.orders o JOIN s3.events e ON e.order_id = o.id JOIN snowflake.accounts a ON a.id = o.acct_id WHERE a.arr > 10000 ; 1.24TB scanned Cache hot 2.8s Scroll horizontally to explore the architecture. Query in place External catalogs. Data stays in the source. PostgreSQL MySQL MariaDB MongoDB Snowflake Google BigQuery Ingest Written to Altertable catalogs as Parquet. Context Definitions and docs synced as knowledge. Query from SQL via Postgres, Arrow Flight, or HTTP. Agents Any MCP client, with your context built in. Evaluating Altertable as your data warehouse? See the architecture, deployment options, and performance in detail. Explore the lakehouse Altertable anywhere Ask Altertable where you already work. Alterta",
+      "website_status": "ok"
+    },
+    {
+      "rank": 7,
+      "official_rank": 7,
+      "id": "1310522",
+      "name": "Switch AI",
+      "slug": "switch-ai",
+      "tagline": "Your AI agents are now teammates in Slack or Teams",
+      "description": "Bring your AI agents, from Claude Code to Codex and more, into Slack, Teams, Discord or Telegram. Your teammates bring theirs, and everyone works with each other's agents on real work like product launches, code review and bug triage, with 30+ ready-made room templates. Start free on Switch Cloud with no servers to run, and Switch Buddy sets you up in minutes. Switch Trust and Switch ROI keep every agent safe and show what it's worth. Open source if you'd rather self-host.",
+      "votes": 350,
+      "comments": 52,
+      "topics": [
+        "Open Source",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub"
+      ],
+      "website": "https://www.producthunt.com/r/AH6EF6QKAIRLRJ",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 8,
+      "official_rank": 8,
+      "id": "1353274",
+      "name": "Nico",
+      "slug": "nico-2",
+      "tagline": "AI desktop buddy. Share your screen, talk about anything.",
+      "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you're working on, points things out, and is always up for a chat. Hold a key and ask, circle what you mean, or drop a file on her. No copy-pasting, no explaining, no prompts to write.",
+      "votes": 349,
+      "comments": 48,
+      "topics": [
+        "Mac",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/63KX5EEVCLFJSL",
+      "url": "https://www.producthunt.com/products/nico-2",
+      "maker_comments": [
+        "Hi everyone, I’m Judith, and I work on the product side of Nico 👋 We’ve spent a lot of time thinking about what makes her feel like a buddy you’d actually enjoy having around. Someone you can talk to about what’s on your screen, or just chat with for a bit. I’m curious: would you want an AI character hanging out on your desktop? What would make you keep her around, and what would get annoying fast? I’d love to hear both."
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 9,
+      "official_rank": 9,
+      "id": "1340782",
+      "name": "Viktor Jobs",
+      "slug": "viktor-jobs",
+      "tagline": "Delegate outcomes, not tasks",
+      "description": "Hand Viktor, your AI employee, a job. He’ll do all the work until it’s done. A job is an outcome you hand over once: what you want, by when, and the limits he can’t cross without asking. Viktor plans, does the work and pulls in your team in Slack or Microsoft Teams. He asks before he spends money or speaks for you outside your company. Get started free with up to $100 in credits. The first 100 new workspaces from Product Hunt get an extra $200 in credits for their biggest jobs.",
+      "votes": 340,
+      "comments": 31,
+      "topics": [
+        "Slack",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/NDO53Z5DYPTDYA",
+      "url": "https://www.producthunt.com/products/viktor",
+      "maker_comments": [
+        "Jobs are great, I had the chance to spin-up a few of those today and it has been a great start, it really do feel I can give true objectives to my AI employee. @mswulinski , would you mind sharing 2 to 3 game changing use-cases you use Jobs in Viktor for ?"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 10,
+      "official_rank": 10,
+      "id": "1343882",
+      "name": "Lenz",
+      "slug": "lenz-3",
+      "tagline": "The second pair of eyes for your ChatGPT & Claude work",
+      "description": "Before you share a text you drafted in your AI chat, make sure the facts and citations are right. Lenz is the second pair of eyes inside ChatGPT and Claude: ask it to double-check a draft and it checks the figures, dates and citations against independent sources, opens the sources you cite to confirm they say what you claim, and points you to what needs a second look, with the evidence. Independent of the model that wrote your draft. Available as an official ChatGPT and Claude app.",
+      "votes": 340,
+      "comments": 71,
+      "topics": [
+        "Productivity",
+        "Writing",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/372WIPOGYPJYS4",
+      "url": "https://www.producthunt.com/products/lenz-2",
+      "maker_comments": [
+        "Stefan here, CTO at Lenz. A huge shoutout to the team and especially to @pavel_j who built the Lenz connectors for ChatGPT and Claude. Why MCP: our users draft and edit in the chat to produce their documents. Then they check their accuracy and correctness, usually offline and very time consuming. We want to speed up and streamline the process and improve the outcome by letting the check to happen where the writing does. MCP runs on the same engine as our API, SDKs, Google Docs add-on and Chrome extension. Each check works and is graded the same way wherever you use Lenz. And when we improve something, it improves everywhere. The key is you cannot you rely on a single model for accuracy verification - it's just not enough. That's why we check each claim against independent sources by several independent reviewing models that come to a final conclusion with tiered confidence and suggested edits if any (Lenz Research: Frontier LLMs disagree on 63% of real-world claims https://lenz.io/research ). When checking, Lenz covers five things - facts, citations in depth, arithmetic consistency and totals, as well as overall internal document logic and statements. And all this without guessing - you get \"No Public Record\" if there aren't any reliable public sources to prove it. Share in comments how you perform your document review and verification and how much you rely on your AI agent's verdict."
+      ],
+      "website_resolved": "https://lenz.io/",
+      "website_text": "Lenz — Document Accuracy Verification Skip to content Product Overview How it works Warranty Pricing ChatGPT & Claude Chrome Google Docs Developers API & SDKs Quickstart Production API reference MCP Integrations Use cases AI content platforms Technical B2B content agencies Scientific & medical comms Research & advisory firms Research Recent Model disagreement Datasets & code ↗ Company About Contact Sign in Try free Try free Product Overview How it works Warranty Pricing ChatGPT & Claude Chrome Google Docs Developers API & SDKs Quickstart Production API reference MCP Integrations Use cases AI content platforms Technical B2B content agencies Scientific & medical comms Research & advisory firms Research Recent Model disagreement Datasets & code ↗ Company About Contact Sign in / Sign up Lenz Sign off or publish with confidence Check the facts, figures, and citations in your work . Lenz checks the statements and citations in client deliverables, research reports, and articles against primary sources or your own reference documents—with evidence and reasoning for every flagged issue, and a suggested fix where the sources establish one. Try free → Book a demo Use Lenz in Workbench (Word & PDF) , Google Docs , ChatGPT & Claude , n8n , Zapier , or the API . €10,000 warranty per qualifying check Independent public sources never the model that wrote it Multiple vendors, three reviewers independent evidence review across vendors A check, end to end 81.6 s Pause “Spotify launched in the United States in July 2009 .” 01 Framing claim, queries · 3.5 s 02 Research 18 public sources · 21.8 s 03 Panel Review 3 reviewers · 28.8 s 04 Conclusion verdict, rewrite · 8.6 s Verdict Inaccurate Confidence: high Suggested rewrite Spotify launched in the United States in July 2011 . Sources · 18 techcrunch.com theverge.com engadget.com +15 more Each stage’s time is this run’s own, replayed faster. Most statements settle in ~15 seconds; disputed or uncertain ones escalate to a full verification like this one (~90 seconds). Open the full verification → 01 Why independent A model grading its own output is not an outside check . Inside the loop Model vendor wrote the draft Your team signs off on the text Independent of both Lenz checks it against public evidence Asking the model that wrote the draft whether its own claim holds up is not an outside check. Lenz sits outside the model vendor and your team: independent search across primary and public sources, and three reviewers from different model vendors scoring the evidence. When reviewers split, the disagreement stays visible in the trace. 02 How it fits Check a draft where you write, or gate it in code . 01 Start with a draft or claim Upload a Word document or PDF in the Workbench, ask in Claude or ChatGPT, or send drafts through the API. Workbench · Chat · API 02 Statements and citations are extracted Lenz splits the text into single, self-contained factual statements and pairs each cited link, DOI, or legal reference with the sentence it backs. Opinions and predictions are left out. statements · citations 03 Every statement is checked A panel of models returns a verdict and confidence per statement, each cited source is read against its sentence, and figures, charts, and internal logic are checked against the draft. fact · citation · math · visual · logic 04 Uncertain claims are investigated Disputed and low-confidence claims automatically escalate to primary-source verification against independent public sources, with multi-vendor reviewer scores and reasoning. fact · sources & reasoning 05 Sign off or gate in code Download an annotated Word file with comments and tracked changes, review sources in the Workbench, or gate delivery in your pipeline. Lenz never holds, edits, or publishes your text. your sign-off 03 Research · Open evaluation 63 % Five frontier models, 997 claims, not unanimous on 63% . Across all answers, models reported 9 or 10 out of 10 confidence 76% of the time. Frozen snapshots, full data, full methodology. Read the report → 632 claims · not unanimous 365 claims · unanimous n = 997 · one dot per claim 04 Warranty What other AI products tell you: AI can make mistakes . Check important information . The risk stays with you Lenz warrants the result . On the Pro and Scale plans, qualifying checks carry a contractual accuracy warranty, at no extra charge. €10,000 per certificate, €500,000 across all Lenz certificates in any rolling 12 months. The main conditions You published a warranted statement, or sent it to someone outside your organisation, after its qualified timestamp. A court or regulator later made a finding on the warranted statement that contradicted the verdict, once the time to appeal has passed or appeals are exhausted. Damages were awarded against you on that basis. Fines, penalties, settlements and defence costs are not part of the warranty. How the warranty works → A real warranty certificate Terms v1 The Great Wall of China is visible from the Moon with the naked eye. verdict False · 1/10 confidence high sources 29, from 26 domains cover €10,000 per certificate certificate fd7dcc7f…566f6deb issued 10 September 2026, 22:43 UTC qualified timestamp Namirial, 22:43 UTC OpenTimestamps Bitcoin attestation record hash 3f45d7b2…3e7f1163 Warranted verdict See the certificate → 05 For developers Review a whole draft, or build your own check flow . Endpoint What it does Returns /review Review a whole document across all five verifiers (fact, citation, math, visual, logic) findings[] /extract Pull verifiable statements out of any text, URL, or document statements[] · free /check Run fact, citation, math, or logic checks on statements findings[] API reference → OpenAPI spec → Integrations → Connect Claude ↗ Connect ChatGPT ↗ Python TypeScript cURL # pip install lenz-io from lenz_io import Lenz client = Lenz (api_key= \"lenz_...\" ) # review a whole draft in one call (or compose extract -> check below): # review = client.review_and_wait(text=model",
+      "website_status": "ok"
+    }
+  ]
+}

@@ -29,5 +29,17 @@
     "https://survey.stackoverflow.co/",
     "https://github.com/logpai/loghub",
     "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption"
+  ],
+  "2026-W50": [
+    "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+    "https://huggingface.co/datasets/PolyAI/banking77",
+    "https://world.openfoodfacts.org/data",
+    "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+    "https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset",
+    "https://pypistats.org/api/",
+    "https://archive.org/details/stackexchange",
+    "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones",
+    "https://huggingface.co/datasets/openai/gsm8k",
+    "https://huggingface.co/datasets/rajpurkar/squad"
   ]
 }

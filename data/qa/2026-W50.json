@@ -1,0 +1,628 @@
+{
+  "stats": {
+    "date": "2026-W50",
+    "analyzed": 10,
+    "passed": 10,
+    "failed": 0,
+    "revised": 1,
+    "avg_score": 90.5,
+    "tokens": 146078,
+    "usd": 0.0973,
+    "seconds": 131.2,
+    "models": {
+      "review:deepseek-flash": {
+        "calls": 12,
+        "cache_hit": 5120,
+        "cache_miss": 35514,
+        "output": 41148,
+        "usd": 0.060062519999999994
+      },
+      "analysis:deepseek-flash": {
+        "calls": 12,
+        "cache_hit": 8960,
+        "cache_miss": 32467,
+        "output": 22869,
+        "usd": 0.037236660000000005
+      }
+    },
+    "incomplete": ""
+  },
+  "report_check": [],
+  "products": {
+    "Buffy by Freebuff": {
+      "terms_autofixed": [],
+      "score": 88,
+      "must_fix": [],
+      "unclear": [
+        "对想做 DA/DS 的学生：可以学到两点。 → DA/DS 是未解释的岗位缩写，零基础读者不知道它指数据分析/数据科学方向。",
+        "本质是阈值和策略设计，和转化漏斗分析思路相通。 → “转化漏斗”未做任何解释，零基础读者无法理解这个类比。",
+        "用统计检验判断差异是否显著 → “统计检验”“显著”是术语，没说清是什么检验、显著意味着什么。",
+        "回答“浏览页数、页面停留时间、跳出率和流量来源能否有效区分购买与未购买会话” → “跳出率”未解释，零基础读者不知道它是“只看了这一页就离开的比例”。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 1,
+      "first_draft": {
+        "score": 74,
+        "issues": [
+          "③ 技术栈缺少标注：- 后端：资料未提及"
+        ],
+        "must_fix": [],
+        "unclear": [
+          "处理停留时间的偏态分布 → 零基础读者不知道什么是「偏态分布」，也未说明为何要做对数或截尾变换。",
+          "尝试一个树模型，对比 F1，做特征重要性解释 → 「树模型」和「特征重要性」未作解释，读者难以理解它在做什么。"
+        ],
+        "relabel": [
+          {
+            "quote": "资料没有写明目标用户画像，但从它连接 Gmail、Calendar、Slack、Notion 这类办公工具来看，主要面向已经在用这些工具的人。[已知]",
+            "reason": "资料只列出 Buffy 可连接 Gmail、Calendar、Slack、Notion、Linear 等应用；「目标用户主要面向已经在用这些工具的人」是据此推出的判断，资料并未给出用户画像，应标 [推测]。"
+          },
+          {
+            "quote": "愿不愿意付钱？产品主打“100% 免费、不限量，靠不打扰人的广告支撑”，说明团队判断用户对付费有抵触。[已知]",
+            "reason": "「完全免费、不限量、靠不打扰人的广告」有依据，但「团队判断用户对付费有抵触」是动机上的外推，资料未提及团队这样判断，应标 [推测]。"
+          },
+          {
+            "quote": "前端：iOS/Android 原生或跨平台 App，加网页和桌面端 [已知]",
+            "reason": "资料只说「available on iOS/Android, web, and desktop」；「原生或跨平台」的实现方式没有依据，应标 [推测]。"
+          },
+          {
+            "quote": "反映的行业趋势：个人 AI 助手正在从“聊天问答”走向“替你办事”，并且开始用免费加广告的方式抢用户。[已知]",
+            "reason": "资料只描述 Buffy 这一个产品的设计与商业模式，无法支撑「行业趋势」「同行都开始用免费加广告」这类行业级事实断言，应标 [推测] 或改为仅限 Buffy 本身的描述。"
+          }
+        ]
+      },
+      "plan": {
+        "rank": 1,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+        "method": "转化漏斗与分群",
+        "question": "网站会话的浏览页数、页面停留时间、跳出率和流量来源，能否有效区分最终购买与未购买的会话？",
+        "relevance": "Buffy 代用户购物和安排任务需要从会话信号判断意图并适时介入；该项目用会话特征分群并识别购买转化。",
+        "fields": "网站会话：浏览页数、停留、跳出率、流量来源、是否购买"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "一个能替你买东西、订位子、盯进度的免费 AI 助手"
+      }
+    },
+    "Bond": {
+      "terms_autofixed": [
+        "Baseline"
+      ],
+      "score": 81,
+      "must_fix": [],
+      "unclear": [
+        "用混淆矩阵找出易混意图对，并解释业务含义（比如“卡片丢失”和“卡片被吞”为什么容易混） → “混淆矩阵”未作解释，零基础读者不知道它是什么、怎么定位易混类别。",
+        "易混意图对的召回率单独报告 → “召回率”未解释，零基础读者无法理解该指标含义。",
+        "用固定随机种子的测试集划分测量 → “随机种子”和“固定随机种子”未解释，读者不明白为何要固定以及它保证什么。"
+      ],
+      "relabel": [
+        {
+          "quote": "技术原理：输入是邮件、Slack 消息、会议记录这些散落的文字；处理环节要先把它们读成“这是一件什么事、该谁做、什么时候要”，再排优先级、合并重复项；输出是一份待办清单，以及会议前的准备材料、跟进邮件草稿，还能把任务派给 AI 助手或同事 [已知]。",
+          "reason": "原始资料只说明产品把邮件、Slack 消息和会议记录汇总成自动更新的优先级待办，并提到会议准备、跟进草稿和分派任务；并未说明处理环节会抽取“该谁做、什么时候要”或“合并重复项”。该句混合了资料依据与推测，不应整句标 [已知]，应将“合并重复项”“抽取负责人/截止时间”等改为 [推测]。"
+        },
+        {
+          "quote": "这里“AI 助手”指的是能自己拆步骤、调用工具办事的 AI（Agent：能自己拆步骤、调用工具办事的 AI 助手）[已知]。",
+          "reason": "原始资料只出现“AI agents”一词，没有给出其能力定义；“能自己拆步骤、调用工具办事”是外部常识性解释，不是资料中的产品事实，不能标 [已知]（可作为术语注释且不标依据）。"
+        }
+      ],
+      "relabel_applied": 2,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://huggingface.co/datasets/PolyAI/banking77": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 2,
+        "dataset_url": "https://huggingface.co/datasets/PolyAI/banking77",
+        "method": "文本分类",
+        "question": "银行客服提问文本能否按 77 种意图标签稳定分类，并区分易混淆意图？",
+        "relevance": "Bond 把邮件、Slack 和会议信息转成待办并分派；银行客服意图分类对应把非结构化消息路由到正确任务类型。",
+        "fields": "银行客服提问文本，77 种意图标签"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "把邮件、聊天和会议记录自动变成一份待办清单"
+      }
+    },
+    "Kilo Desktop": {
+      "terms_autofixed": [],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "“再用余弦相似度找相似商品”——“余弦相似度”没有解释；零基础读者不知道它是用来衡量什么相似程度的指标，因此无法理解这句。建议补一句直白说明，例如“把两段成分文本转成数字向量后，计算两者方向上的接近程度”。",
+        "“并把评级作为排序时的参考项”“前 10 结果里高评级商品的比例”——“评级”没有说明是什么（例如 Open Food Facts 的营养评分体系及其等级或分值方向），零基础读者无法理解什么是“高评级”。建议首次出现时用一句话解释其含义与取值方式。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/kilo-org/kilo-desktop": {
+          "status": "ok",
+          "code": 200,
+          "repo": "Kilo-Org/kilo-desktop",
+          "stars": 33,
+          "pushed_at": "2026-12-15",
+          "stale": false
+        },
+        "https://world.openfoodfacts.org/data": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 3,
+        "dataset_url": "https://world.openfoodfacts.org/data",
+        "method": "推荐或检索排序",
+        "question": "能否用食品的品牌、成分、营养值和包装字段构建相似商品检索与排序，并把评级作为排序参考？",
+        "relevance": "Kilo 把 500+ 模型和 19,000 个包作为候选目录供 agent 选用；该项目在食品目录上做相似检索与排序，迁移的是“大目录中按属性选候选”的思路。",
+        "fields": "食品：成分、营养值、品牌、包装、评级"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "在一个窗口里并排跑多个写代码的 AI 助手"
+      }
+    },
+    "Solid": {
+      "terms_autofixed": [
+        "Agent"
+      ],
+      "score": 86,
+      "must_fix": [],
+      "unclear": [
+        "然后用聚类 (让电脑自动把相似的东西分堆) 或孤立森林等方法做对比模型。 → “孤立森林”未解释，零基础读者不知道它是什么方法。",
+        "再用统计方法（如基于均值和标准差的偏离度、四分位距）做 baseline (用来对比的基准成绩) 异常标记 → “四分位距”未解释，零基础读者不易理解。",
+        "学生做出 MVP 需要：基础编程能力（Python 或 JavaScript）、对 API (程序之间互相调用的接口，像餐厅的点菜窗口) 调用的理解、简单的权限管理逻辑。 → “MVP”未解释，零基础读者可能不懂。"
+      ],
+      "relabel": [
+        {
+          "quote": "输入是你交给 agent 的任务描述和你授权的应用账号 [已知]",
+          "reason": "资料只说 agent 在你的应用里工作、可拥有自己的账号和虚拟卡且不需要你的账号，未说输入是“你授权的应用账号”；该具体说法在原始资料中找不到直接依据。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 4,
+        "dataset_url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+        "method": "异常检测",
+        "question": "纽约出租车行程的车费、距离、时长和上下车地点中，哪些组合表现为异常行程，如异常高费或异常时长？",
+        "relevance": "Solid 的 agent 在业务应用里发现并修复出问题；出租车行程异常检测对应从运营记录中自动发现异常流程。",
+        "fields": "纽约出租车行程：上下车时间地点、距离、车费、小费"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "给小微企业派活的AI助手，自己动手把活干完"
+      }
+    },
+    "Claude Duet": {
+      "terms_autofixed": [],
+      "score": 91,
+      "must_fix": [],
+      "unclear": [
+        "再做统计检验确认差异是否显著 → “统计检验”“显著”对零基础读者是未解释术语，读者不清楚它在检验什么、为何能说明差异可信",
+        "再试一个树模型对比 → “树模型”未解释，读者不知道它是与逻辑回归并列的另一类分类模型，也不明白对比的意义",
+        "第 3–5 天做特征汇总与探索分析 → “特征”“探索分析”都是术语，零基础读者不知道具体要做些什么"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 5,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset",
+        "method": "留存/流失预测",
+        "question": "在线课程前几周的点击、作业提交和成绩表现，能否预测学生最终是否退课？",
+        "relevance": "Claude Duet 主动检查工具并在用户开口前接手任务；该项目用学习行为提前识别退课风险，迁移的是“提前预判并主动介入”。",
+        "fields": "在线课程学习行为：每日点击、作业提交与成绩、是否退课"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "一个会自己盯着你的邮件和日历、主动帮你干活的 AI 助手"
+      }
+    },
+    "Altertable": {
+      "terms_autofixed": [
+        "SDK",
+        "MCP"
+      ],
+      "score": 91,
+      "must_fix": [],
+      "unclear": [
+        "以及 SDK 采集的产品事件和 OpenTelemetry 传来的日志指标 [已知] → OpenTelemetry 对零基础读者未作解释（是什么、负责传什么），只堆了术语。",
+        "对想做 DA / DS 的学生：可以学到两件事 → DA / DS（数据分析师 / 数据科学家）缩写未展开，零基础读者看不懂。",
+        "模型用带周季节性的时间序列方法（如季节性朴素法或简单的回归模型） → 「季节性朴素法」未说明具体做法（如直接取下钻到上周同一日），读者无法判断这一步在干什么。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://duckdb.org/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://pypistats.org/api/": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 6,
+        "dataset_url": "https://pypistats.org/api/",
+        "method": "时间序列预测",
+        "question": "某个 Python 包按日下载量能否用历史序列预测未来 7 天的下载趋势？",
+        "relevance": "Altertable 把产品事件、日志和指标汇成可查询的数据层；PyPI 下载量是按日指标流，项目迁移的是对事件与指标流做持续聚合与预测。",
+        "fields": "Python 包的下载量：按日、版本、系统"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "把公司散落各处的数据汇到一起，让 AI 助手帮你查和盯"
+      }
+    },
+    "Switch AI": {
+      "terms_autofixed": [
+        "MVP"
+      ],
+      "score": 91,
+      "must_fix": [],
+      "unclear": [
+        "\"得分回归的解释力（R²）提升至少 0.03\" → 全文解释了 AI agent、API、baseline、AUC 等术语，但 R² 未作解释，零基础读者不知道这是什么指标。",
+        "\"至少 1 个在统计上显著（p<0.05）相关\" → p<0.05 的含义未解释，前文对其他术语都给了白话说明，这里缺少。",
+        "\"并给出效应大小\" → “效应大小”是统计术语，未解释它指什么、怎么看。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://api.slack.com/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://core.telegram.org/bots/api": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://archive.org/details/stackexchange": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 7,
+        "dataset_url": "https://archive.org/details/stackexchange",
+        "method": "网络/关系分析",
+        "question": "在选定的 StackExchange 子站中，回答者与评论者的互动关系是否与问题更快获得采纳答案或更高得分相关？",
+        "relevance": "Switch 把多个 AI agent 和团队成员放进同一 Slack 或 Teams 房间协作；StackExchange 的问答与评论互动网络对应多人围绕同一任务协作的结构。",
+        "fields": "各问答社区全量帖子：标题、正文、标签、得分、时间、采纳答案（选小型子站）"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "把多个 AI 助手拉进团队聊天群，像同事一样一起干活"
+      }
+    },
+    "Nico": {
+      "terms_autofixed": [
+        "聚类"
+      ],
+      "score": 95,
+      "must_fix": [],
+      "unclear": [],
+      "relabel": [
+        {
+          "quote": "另外，产品方在评论里主动问“什么会让你愿意一直留着它、什么会很快让人烦”，这本身说明留存和打扰之间的平衡还没被验证 [已知]。",
+          "reason": "资料里确实有这句提问，但“平衡还没被验证”是分析者据此推出的判断，并非资料中的事实陈述，标 [已知] 不妥，应改为 [推测]。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://www.electronjs.org/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://github.com/openai/whisper": {
+          "status": "ok",
+          "code": 200,
+          "repo": "openai/whisper",
+          "stars": 114778,
+          "pushed_at": "2026-08-31",
+          "stale": false
+        },
+        "https://github.com/tesseract-ocr/tesseract": {
+          "status": "ok",
+          "code": 200,
+          "repo": "tesseract-ocr/tesseract",
+          "stars": 77924,
+          "pushed_at": "2026-12-14",
+          "stale": false
+        },
+        "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 8,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones",
+        "method": "聚类分群",
+        "question": "用手机传感器统计特征做聚类，六种人体动作是否形成可区分且稳定的簇？",
+        "relevance": "Nico 通过屏幕、文件等上下文判断用户正在做什么；手机传感器动作识别对应从多通道信号推断当前情境。",
+        "fields": "手机传感器特征，标签为六种人体动作"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "一个住在电脑桌面上的 AI 伙伴，能看你屏幕陪你聊天"
+      }
+    },
+    "Viktor Jobs": {
+      "terms_autofixed": [
+        "Baseline",
+        "回归"
+      ],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "并给出每个因素的系数和显著性检验结果 → “显著性检验”以及后面的“p 值小于 0.05”都没有解释；零基础读者无法理解这是做什么、0.05 是什么意思",
+        "词数和数值个数两个系数的 p 值小于 0.05 → “p 值”没有说明含义，前面的“显著性检验”也没有解释，零基础读者无法理解如何判断结果是否可信"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://huggingface.co/datasets/openai/gsm8k": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 9,
+        "dataset_url": "https://huggingface.co/datasets/openai/gsm8k",
+        "method": "回归与因素解释",
+        "question": "小学数学应用题的题目词数、数值个数与解答步骤数之间是否存在可解释的关系？",
+        "relevance": "Viktor 接手一个结果后要自行规划步骤并推进；GSM8K 的逐步解答对应把目标拆成可执行步骤，项目分析哪些题目因素影响步骤规模。",
+        "fields": "小学数学应用题与逐步解答"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "交给 AI 员工一个目标，它自己拆步骤干到完成"
+      }
+    },
+    "Lenz": {
+      "terms_autofixed": [],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "再用假设检验比较组间差异，例如对位置比例做方差分析或非参数检验，对长度做同样的比较 → “方差分析”“非参数检验”未做任何解释，零基础读者不知道这两种方法是什么、为什么二选一。建议补一句白话说明（方差分析比较各组均值是否差异过大；非参数检验用于分布不满足正态假设时比较组的整体分布）。",
+        "并报告各组答案长度的中位数差异；用检验的 p 值和效应量衡量 [推测] → “p 值”“效应量”未解释，零基础读者无法判断这两个指标各自回答什么问题。建议说明 p 值用于判断差异是否可能由随机波动造成、效应量用于说明差异实际有多大。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://huggingface.co/datasets/rajpurkar/squad": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 10,
+        "dataset_url": "https://huggingface.co/datasets/rajpurkar/squad",
+        "method": "对照比较与假设检验",
+        "question": "在 SQuAD 中，不同问题类型的标准答案在段落中的位置和答案长度是否存在显著差异？",
+        "relevance": "Lenz 要核对草稿中的事实和引用并在来源中定位证据；SQuAD 把问题映射到文章答案片段，迁移的是“在来源中定位并核验证据”。",
+        "fields": "阅读理解：文章段落、问题、标准答案"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "在 AI 聊天窗口里帮你核对草稿中的事实和引用是否靠谱"
+      }
+    }
+  }
+}
