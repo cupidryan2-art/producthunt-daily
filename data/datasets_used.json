@@ -41,5 +41,17 @@
     "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones",
     "https://huggingface.co/datasets/openai/gsm8k",
     "https://huggingface.co/datasets/rajpurkar/squad"
+  ],
+  "2026-W51": [
+    "https://archive.ics.uci.edu/dataset/320/student+performance",
+    "https://github.com/karolpiczak/ESC-50",
+    "https://info.arxiv.org/help/api/index.html",
+    "https://dumps.wikimedia.org/other/pageviews/readme.html",
+    "https://github.com/logpai/loghub",
+    "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+    "https://archive.ics.uci.edu/dataset/352/online+retail",
+    "https://huggingface.co/datasets/abisee/cnn_dailymail",
+    "https://www.gharchive.org/",
+    "https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log"
   ]
 }

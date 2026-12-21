@@ -1,0 +1,252 @@
+{
+  "date": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "source": "api",
+  "note": "",
+  "fetched_at": "2026-12-21T19:49:46+00:00",
+  "products": [
+    {
+      "rank": 1,
+      "official_rank": 1,
+      "id": "1348048",
+      "name": "LayerPx",
+      "slug": "layerpx",
+      "tagline": "From messy ideas to a plan tree for solo or team work",
+      "description": "LayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan.",
+      "votes": 647,
+      "comments": 252,
+      "topics": [
+        "Productivity",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/ZFMCYY5JED54E4",
+      "url": "https://www.producthunt.com/products/layer-4",
+      "maker_comments": [
+        "Hey Product Hunt! 👋 Vitaly (Well) here, founder of LayerPx. Two years ago you made Layer #1 Product of the Day. You also told us what was broken: slow support, buggy features, no clear way to cancel. So we rebuilt it from scratch. High-speed work today is mostly decisions: which goal, which branch, what's next. I only make those calls fast and right when I see the whole project at once, broken into goals, without the noise. That's why I built LayerPx: out of the whole pile, it shows me the two tasks that actually move things forward today. LayerPx turns messy ideas into a plan tree: → Paste your notes or a ChatGPT answer, get goals, tasks and next steps → Work it as a map, a list or a board, solo or with your team, live → Connect Claude or ChatGPT (MCP) and let them read and edit your plan → Dictate tasks and notes instead of typing → Super Focus hides everything except the goal you're finishing Solo? Free forever, no card. Teams get the Office: $29/month flat, no per-seat pricing. Launch week only: claim a Founder Key. 4 months of the Office free, turn it on any time in the next 6 months. No card: https://px.layerpx.com/?claim=founder-key I'm here all day. Share your feedback, questions, suggestions, and happy planning!"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403；px.layerpx.com: 正文过短（可能靠 JavaScript 渲染）"
+    },
+    {
+      "rank": 2,
+      "official_rank": 2,
+      "id": "1359227",
+      "name": "PixVerse V7",
+      "slug": "pixverse-v7",
+      "tagline": "A flagship AI video model for fast, precise production",
+      "description": "PixVerse V7 is a flagship AI video model for bringing your ideas to life with cinematic visuals, native audio and precise creative control, making high-quality video creation faster and more affordable.",
+      "votes": 510,
+      "comments": 76,
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Games"
+      ],
+      "website": "https://www.producthunt.com/r/PIYGXUFUUS6X2U",
+      "url": "https://www.producthunt.com/products/pixverse",
+      "maker_comments": [
+        "Hi Product Hunt! 👋 We’re the PixVerse team. PixVerse V7 is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable. PixVerse V7 can generate up to 60 seconds of 2K video with native audio in a single pass. You can add timestamps to your prompt to guide dialogue, camera movement, cuts, and visual effects, with control over how a scene unfolds. You can also use storyboards, soundtracks, or existing footage as references. These can help you change a character, place a product in a new setting, or maintain a consistent visual style across shots as you explore different versions. If you try PixVerse V7 , we’d appreciate feedback on what worked well, where the results fell short, and what would make it more useful in your workflow!"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 3,
+      "official_rank": 3,
+      "id": "1363308",
+      "name": "Ateve",
+      "slug": "ateve",
+      "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
+      "description": "Ateve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost. Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content.",
+      "votes": 467,
+      "comments": 203,
+      "topics": [
+        "API",
+        "Artificial Intelligence",
+        "Search"
+      ],
+      "website": "https://www.producthunt.com/r/FB3QWCCWGF7LAO",
+      "url": "https://www.producthunt.com/products/ateve",
+      "maker_comments": [
+        "I’m Joey, Head of Growth at Ateve, and I’ve been leading our global launch. Through conversations with AI developers, I’ve noticed that even as models become more powerful, accessing external information quickly, accurately, and affordably remains a fundamental challenge. Especially when agents perform multi-step search and reasoning, every millisecond of latency, the quality of retrieved content, and every token consumed directly impact the user experience and operating costs. That’s one of the reasons I joined Ateve. I believe AI Search should be more than a retrieval tool — it should be the infrastructure that enables agents to understand the real world. As someone leading developer relations and growth, I’d love to hear what you’re building and what problems existing Search APIs still haven’t solved for you. Feel free to reach out, share your ideas, or challenge what we’re building. All feedback is welcome! 🌱"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 4,
+      "official_rank": 4,
+      "id": "1343047",
+      "name": "own.page 2.0",
+      "slug": "own-page-2-0",
+      "tagline": "Paste one link. AI builds your bento link in bio",
+      "description": "Paste your social media, existing link-in-bio or website and get a ready page, made with AI in under a minute. Add widgets for what you want to achieve: win clients, grow your audience, sell your products and showcase your work. Put it in your bio, check your traffic, collect emails and use your own domain. Restyle it anytime with new bento tile styles, or just ask Claude or ChatGPT to edit it for you.",
+      "votes": 437,
+      "comments": 82,
+      "topics": [
+        "Productivity",
+        "Website Builder",
+        "No-Code"
+      ],
+      "website": "https://www.producthunt.com/r/AO6UXDQ3KE3FL5",
+      "url": "https://www.producthunt.com/products/own-page",
+      "maker_comments": [
+        "Hey Product Hunt! 👋 Elitza here, co-founder of own.page . Back in May, this amazing community helped us become #2 Product of the Day! That launch changed so much for us, and since then, we've grown to over 12,000 creators . Thank you for being part of our journey! ❤️ Over the past few months, we've been constantly improving the product, listening to our users and shipping new features. But we noticed one recurring problem: Many people signed up, saw an empty page and left. Building a page from scratch takes time. Most creators want to focus on what they do best - creating - rather than figuring out how to design their online presence. So we decided to change that. 🚀 Introducing own.page AI Simply paste your social media profile, existing link in bio or website, and our AI will build your entire page in under a minute, with three personalized designs to choose from. We've put so much love into making every generated page reflect the person behind it, rather than looking like another generic template. But own.page is much more than just a beautiful link in bio. It's a place where you can: 🎯 Grow your audience - connect all your socials, promote upcoming premieres and build your newsletter. 🤝 Land brand deals - showcase your media kit, collaboration rates and contact form. 💸 Monetize your presence - sell your own products and showcase your Stripe-verified earnings. 📊 Analyze your data - track visits and clicks, own your email list and connect your custom domain. 🎨 Make it truly yours - customize your page with five new bento tile styles and flexible design options. 🤖 Edit with AI - manage and update your page directly through MCP with Claude or ChatGPT Our goal is simple: give creators everything they need to create, grow and monetize their online presence, all from one beautiful page. 🎁 Exclusive Product Hunt deal Get 30% OFF your first year on any yearly plan with the code PRODUCTHUNT , valid until December 20. And this is just the beginning. We're shipping improvements every single week, and your feedback directly shapes what we build next. I'd genuinely love for you to try our AI and tell us: What did the AI get right about you? What did it get wrong? What would make own.page even more useful for you? Every page should be unique, because every creator is. 💜 Alex and I will be here all day, answering your questions, reading your feedback and checking out the pages you create. Can't wait to see what you build! 🙌"
+      ],
+      "website_resolved": "https://own.page/",
+      "website_text": "own.page - Link in Bio Website Builder | Create a Personal Website Explore Features Pricing FAQ Log in Sign up New subscribers + 0 this week Call booked Brand shoot Tue 10:00 · 60 min Link clicks 0 ↑ 38% Profile visits 0 2.4× more in the last 30 days Your personal page, built with AI in minutes A beautiful link in bio. With the power of a website. Showcase your work, grow your audience and turn visitors into customers. Build your personal page in minutes with AI. own.page/ Claim it Loved by 12,000+ creators Designer Business Photographer Founder Musician Coach own.page/ leanovak Trusted by creators and brands with 7M+ followers. Jack Nobile @jacknobile · Magician 1.48M 269.7K Nicolò Balini @humansafari · Travel creator 1.46M 1.24M @wai Buddhist teachers 444K 34.3K @bloopersmagazine Film magazine 258K 163.7K @paullor Storytelling creator 244K 184K @lauton Supplements brand 199.6K 7.6K @lucaillusionist Magician & YouTuber 144K 18K @kypteclifestyle Audio brand 132.5K 115K @chiolecca Fashion school 122.9K 113K @archifolk Café & architecture media 108.7K @docearoma Fragrance brand 108K @barnie Clothing brand 87K @helloasso Nonprofit platform 66.7K 19.9K @santome Product designer & creator 65.6K @melissaindia Footwear brand 59.4K 11K @lcgamesdigitais Games store 50.4K 16.2K @olya-usolya Amigurumi designer 49.9K 19.2K @mymug Custom mugs brand 47.9K 19.4K @rodenas DJ 40.5K 3.4K @nicomaulen DJ (tech house) 39.6K @sneakyramy Engineer & creator 35.1K 14.4K @verynormaljake Comedy creator 33.3K 4.9K @marketing_espresso Marketing educator 31.2K @candythetrader Trader & streamer 30K 28.3K @ariedezign Graphic designer 25.1K 1.2K @directa Broker community 23.4K 19.3K @yulikay Podcast host & creator 21.5K 16.5K @leorodriguez DJ & producer 19K 12.7K @staryoga Yoga creator 16.9K @lemonyellowllp Design studio 14.4K @katedeyneka Founder 13.8K 2.3K @seratinanerd TV series community 12.2K 10.9K Jack Nobile @jacknobile · Magician 1.48M 269.7K Nicolò Balini @humansafari · Travel creator 1.46M 1.24M @wai Buddhist teachers 444K 34.3K @bloopersmagazine Film magazine 258K 163.7K @paullor Storytelling creator 244K 184K @lauton Supplements brand 199.6K 7.6K @lucaillusionist Magician & YouTuber 144K 18K @kypteclifestyle Audio brand 132.5K 115K @chiolecca Fashion school 122.9K 113K @archifolk Café & architecture media 108.7K @docearoma Fragrance brand 108K @barnie Clothing brand 87K @helloasso Nonprofit platform 66.7K 19.9K @santome Product designer & creator 65.6K @melissaindia Footwear brand 59.4K 11K @lcgamesdigitais Games store 50.4K 16.2K @olya-usolya Amigurumi designer 49.9K 19.2K @mymug Custom mugs brand 47.9K 19.4K @rodenas DJ 40.5K 3.4K @nicomaulen DJ (tech house) 39.6K @sneakyramy Engineer & creator 35.1K 14.4K @verynormaljake Comedy creator 33.3K 4.9K @marketing_espresso Marketing educator 31.2K @candythetrader Trader & streamer 30K 28.3K @ariedezign Graphic designer 25.1K 1.2K @directa Broker community 23.4K 19.3K @yulikay Podcast host & creator 21.5K 16.5K @leorodriguez DJ & producer 19K 12.7K @staryoga Yoga creator 16.9K @lemonyellowllp Design studio 14.4K @katedeyneka Founder 13.8K 2.3K @seratinanerd TV series community 12.2K 10.9K Widgets Links are boring. Widgets are alive. Live follower counts, playable music, videos, bookings and more. 50+ widgets that show who you are. Get clients Sell Show your work Grow an audience Visitors message you, see your prices and reach you on WhatsApp without leaving your page. Contact form Services Experience WhatsApp QR code Cal.com and Calendly 50+ widgets and integrations, with new ones every month Made with AI AI builds your page. And edits it when you ask. Built by AI Paste a link. Get your page. Drop in your Instagram, Linktree or website. The AI reads it, suggests a few looks and builds your page in a minute or two. linktr.ee/ivyrowe 1–2 min Your own.page Build my page Edit it by chatting Just tell ChatGPT or Claude. Connect own.page to ChatGPT or Claude and change your page in plain words: add links and widgets, switch the theme, move tiles, check your stats or undo a change. Add my new single and make the page darker Done ✓ Added a Spotify player and switched to the Obsidian theme. How to connect → Included in every plan From first visit to new client Everything you need to turn profile visits into clients. 01 Create Launch a professional page in minutes. Drag in your work, links and widgets, hit publish and you are live. No code, no setup and no designer needed. Drag-and-drop editor Photos, links and widgets Your own domain 02 Make it yours Not a template. You. Fonts, colors, backgrounds and layouts that match your style, so your page looks like your brand and nobody else’s. Themes and fonts Colors and backgrounds Flexible layouts 03 Build trust Show your work. Build trust. Portfolio, services, reviews and live social stats in one place, so visitors see right away why they should work with you. Portfolio and projects Live social stats 50+ widgets 04 Convert Turn visitors into inquiries and bookings. Give every visitor a clear next step: send an inquiry, book a call or join your newsletter. Contact forms Cal.com and Calendly Newsletter sign-ups 05 Understand See what brings you clients. Know where visitors come from, what they click and which channels turn into real inquiries. Traffic sources Clicks and conversions Audience insights Real stories Why people switch to own.page. Creators, designers and artists on what changed once they had their own page. 01 Replace your expensive website 02 Showcase everything. Without the visual clutter. 03 Wow your clients. Decide with data. “ I needed a “website” aka just a place with a whole bunch of links that looks better than a Linktree. And Ownpage is the smoothest way to solve that. Took me literally a couple of minutes. ” VK Vicktoria Klich Left a website builder Website builder plan €16/mo Domain renewal €20/yr Booking plugin €9/mo Newsletter tool €12/mo own.page Everything on one page Pro $12 /mo “ Own.page let me disen",
+      "website_status": "ok"
+    },
+    {
+      "rank": 5,
+      "official_rank": 5,
+      "id": "1368533",
+      "name": "Revolte 2.0",
+      "slug": "revolte-2-0-3",
+      "tagline": "Your always-on software factory. You approve what ships.",
+      "description": "Revolte 2.0 is your always-on software factory. Give it the engineering work that keeps slipping to next sprint: framework upgrades, security fixes, flaky tests, stories waiting for a pull request. Agents run each job using your code and your standards, then stop wherever you want to approve. Start from a ready-made workflow, change it without code, and pick the AI model for each step. Free plan, no credit card, and no repo needed for your first prompt.",
+      "votes": 435,
+      "comments": 99,
+      "topics": [
+        "Software Engineering",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "OpenAI Day"
+      ],
+      "website": "https://www.producthunt.com/r/JRWSE26L5I6KEJ",
+      "url": "https://www.producthunt.com/products/revolte",
+      "maker_comments": [
+        "Hi Product Hunt, 👋 Raj here, co-founder of Revolte. Revolte 2.0 is live today and you can try it free at https://revolte.ai (no credit card, and you don't need to connect a repo to try your first prompt). A quick intro if you haven't seen us before. Revolte is an AI SDLC platform. You set up a workflow for a specific engineering job, like an upgrade, a security fix, testing or a migration, and AI agents run it on your code. Tests and checks run along the way, and someone on your team has to sign off on the result. At the end you get a pull request to review. The idea came from something Partha (my co-founder) and I kept running into. An engineer would get great results out of an AI agent and the rest of the team would want the same. But all there was to share was a long prompt sitting in that one person's notes. We wanted the runs that worked to become something the whole team could reuse. Version 2.0 is a rebuilt app with a much simpler setup, and there's a lot that's new. The parts I'm most excited about: a workflow for one use case can now run across your whole project, covering all its apps and repos, and open the pull requests Agent Studio, where you can use our Software Engineer and Quality Engineer agents or build your own with the model and tools you want if something works well in chat, you can turn it into a workflow and adjust the steps Plan First mode, where the agent shows you its plan and waits for your OK before it starts a knowledge base for each project, so agents answer from your docs and tell you when the answer isn't there a CLI you can install with npm to start workflows and check runs from the terminal It connects to GitHub, Jira and Figma, plus anything else that supports MCP. I'd really like to hear what engineering work you'd hand to a workflow like this. Leave it in the comments and I'll reply with how we'd set it up, or tell you honestly if Revolte isn't a good fit.",
+        "When you build with an always-on software factory, you can focus your work on taste. @Revolte is a perfect example. S/O to @rajagopalanar and team for the great work here. Love this level of craft."
+      ],
+      "website_resolved": "https://revolte.ai/",
+      "website_text": "AI SDLC Platform: Your Always-On Software Factory | Revolte Skip to content Platform Platform Platform overview Everything it takes to run engineering on AI. AI Workflows & Agents Workflow Studio and Saved Agents. Context Studio Engineering knowledge, captured once. Revolte Harness Sandboxed, permissioned, always on. Revolte IDP & Platform Environments, pipelines and infra. Governance Approval gates and human sign-off. Delivery Intelligence Delivery outcomes and AI ROI. Integrations GitHub Jira Figma AWS Google Cloud MCP All integrations Platform overview Everything it takes to run engineering on AI. Explore Solutions By job Plan & specify Refinement takes our best engineers' time. Forward engineering Stories wait too long to become pull requests. Quality engineering Our test suite is flaky, slow or out of date. Security & compliance Audits and security findings pile up. Modernization & migration We're stuck on legacy code or old frameworks. Fleet operations The vulnerability backlog keeps growing. Run & operate Incidents and support tickets eat our week. Architecture & code reviews We need a fast read on code or cloud we inherited. Plan Plan & specify Build Forward engineering Assure Quality engineering Secure Security & compliance Modernize Modernization & migration Scale Fleet operations Run Run & operate Assess Architecture & code reviews Plan Plan & specify Build Forward engineering Assure Quality engineering Secure Security & compliance Modernize Modernization & migration Scale Fleet operations Run Run & operate Assess Architecture & code reviews Ready-to-run workflows for every stage All solutions Why Revolte Why Revolte Enterprise Scale AI across engineering. Keep control. Startup Ship product faster with the team you have. Developers Delegate maintenance work and review every change. Security leaders Governance, isolation and audit for AI agents. SOC 2 Type 2 Independently audited GDPR DPA for Enterprise Zero code retention Not stored after a run No training on your code Never used for models BYOC On AWS and Google Cloud Workflows Docs Pricing Resources Learn Glossary Compare Company Blog Changelog Trust Center Get in touch Contact What changes for a tech lead when agents execute Confidence scores need exits Declared versus observed: two views of every dependency All posts Book a demo Start free Book a demo Platform Platform Platform overview Everything it takes to run engineering on AI. AI Workflows & Agents Workflow Studio and Saved Agents. Context Studio Engineering knowledge, captured once. Revolte Harness Sandboxed, permissioned, always on. Revolte IDP & Platform Environments, pipelines and infra. Governance Approval gates and human sign-off. Delivery Intelligence Delivery outcomes and AI ROI. Integrations GitHub Pull requests your team reviews. Jira Tickets that start workflows. Figma Designs as context, read only. AWS Run inside your own account. Google Cloud Sandboxes in your project. MCP Any other tool, governed. All integrations Solutions All solutions Ready-to-run workflows for every stage By job Plan & specify Forward engineering Quality engineering Security & compliance Modernization & migration Fleet operations Run & operate Architecture & code reviews Why Revolte Enterprise Scale AI across engineering. Keep control. Startup Ship product faster with the team you have. Developers Delegate maintenance work and review every change. Security leaders Governance, isolation and audit for AI agents. Workflows Docs Pricing Resources Learn Glossary Compare Company Blog Changelog Trust Center Get in touch Contact Start free New Introducing Revolte 2.0 – The AI SDLC platform The AI SDLC platform : Your always-on software factory Describe the work for Revolte Enter to start Plan a feature Compare architectures Build it with tests Plan a modernization Trusted by engineering teams at Watch a ticket become a signed-off pull request What an AI SDLC platform does for your team An AI SDLC platform carries work across the software development lifecycle with AI agents. Every workflow states what starts it, who approves it and when it stops. Always on Agents keep working the backlog, day and night, inside the workflows you define. Governed by default Named approvers, scoped permissions and an audit record on every run. Proof you can check Every run ends in a reviewed pull request with tests and sign-off attached. Operating model Humans define intent . Revolte executes . See how it works Humans define intent Revolte executes Evidence closes the work Intent Plan Build and test Sign-off Fix the webhook retries dropping on 429 Goal, constraints and accepted risk, set by you You Developer and QA agents on the task Plans it, builds it and tests it Running Red, then green test attached The run closes on evidence, not on a claim Closed You set the goal, the constraints and the risk you will accept. Platform One AI SDLC platform, and how its components connect The same components sit behind every solution and every workflow. 01 Workflows and agents 02 Revolte Harness 03 Context Studio 04 Delivery Intelligence 05 Revolte IDP and Platform 06 Governance 01 Compose Workflows and agents Compose, fork and run workflows. Designed to be edited node by node. 02 Execute Revolte Harness Sandboxed, permissioned execution scoped to each run. 03 Understand Context Studio Components, dependencies and ownership as a graph that findings are written back to. 04 Measure Delivery Intelligence Outcome, cost and cycle time for every run, by workflow and team. 05 Surface Revolte IDP and Platform A portal for browsing workflows, running them and reading evidence. 06 Govern Governance Human sign-off gates, scoped permissions and an audit record. Workflow Studio jira-to-pr Draft Run Trigger Jira: Ready for dev Developer Builds the change QA Tests, lint, scan If checks pass else retry, up to 3x Create draft PR For a named approver retry Developer agent Model Sonnet 5 Effort Medium Tools repo, tests Forked from Jira story ",
+      "website_status": "ok"
+    },
+    {
+      "rank": 6,
+      "official_rank": 6,
+      "id": "1355591",
+      "name": "Agentcall",
+      "slug": "agentcall-7",
+      "tagline": "Your AI agents join meetings and speak 90+ languages",
+      "description": "agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.",
+      "votes": 419,
+      "comments": 126,
+      "topics": [
+        "Meetings",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "GitHub",
+        "OpenAI Day"
+      ],
+      "website": "https://www.producthunt.com/r/W36JT3JUS2R5LE",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "maker_comments": [
+        "Hi Product Hunt, Anand here, one of the makers of agentcall 👋 AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a skill your agent installs that lets it join a call like a teammate. Here's what your agent can do: Join Google Meet, Zoom and Teams , requesting admission like any participant. Work with Claude, Codex, Gemini, Cursor or any custom agent you build. Listen and respond in real-time in 90+ languages . Share its screen, present slides and give live product demos . Use its existing context and tools to look things up, answer questions and even change code while you're talking . Join several meetings at once, with you controlling how it behaves and what it shares. Imagine asking your coding agent to join a standup, explain what it built, share its screen and make a change based on the team's feedback, all during the same call. And it goes beyond coding. You can build agents that handle sales calls, product demos, customer support and interviews in your customers' own languages. We've spent months refining agentcall to make joining and participating in meetings reliable and affordable. To try it, paste this into your agent: Install skill from https://github.com/pattern-ai-labs/agentcall We'd love to hear from you. If your AI agent could join your next meeting, what would you ask it to do? We're here all day to answer questions and hear what worked and what felt awkward. — Anand, Anoop and John",
+        "Two meetings at once? In this demo, Leo takes the Zoom call while ChatGPT joins his Google Meet sync, shares his update and brings back notes. Watch the full demo on YouTube",
+        "What happens when someone asks to go back a slide? In this Teams demo, Claude goes back and builds a new slide to answer a question. Watch the full demo on YouTube"
+      ],
+      "website_resolved": "https://agentcall.dev/",
+      "website_text": "Turn any AI agent into a meeting teammate . AgentCall lets any AI agent join Google Meet, Zoom, and Microsoft Teams — speaking, listening, and collaborating in many languages like a real teammate. Your agent · joining Google Meet ✦ Microsoft Teams ✦ Zoom ✦ Realtime voice ✦ Many languages ✦ Real-time transcription ✦ Webpage video feed ✦ Screenshare ✦ Voice intelligence ✦ Audit logging ✦ Google Meet ✦ Microsoft Teams ✦ Zoom ✦ Realtime voice ✦ Many languages ✦ Real-time transcription ✦ Webpage video feed ✦ Screenshare ✦ Voice intelligence ✦ Audit logging ✦ 01 · How it works One skill install. Your agent is in the meeting. Install the skill, share your API key once, then tell your agent to join any meeting. Live in < 2 minutes Install the skill. Ask your agent to install it. Install join-meeting from github.com/pattern-ai-labs/agentcall View on GitHub Share your API key. Your agent will ask for your API key the first time. Get it from Dashboard → API Keys . Saved once, reused across sessions. Tell your agent to join. \"Join this meeting: https://meet.google.com/abc\" — your agent is in the call, talking, listening, and working. Enabling AI agents to join, participate, and collaborate in meetings— first of its kind globally . Read the Blog 02 · Modes Choose how your agent shows up. Three ways to participate — voice only, full video with a custom webpage as the bot's face, or audio plus screenshare. Audio Voice-only presence. Your agent hears everything and speaks when it has something to say. Clean and lightweight. Best for: assistants, note-takers, voice agents Webpage A/V Render a custom webpage as your bot's video feed. Avatars, live dashboards, slides — anything in HTML becomes the agent's face. Best for: branded bots, dashboards, visual displays Webpage A/V + Screenshare Audio, video, and screenshare at once. Your agent can present slides while narrating, walk through documents, share live demos. Best for: presentations, training, live demos 03 · Realtime voice Talks like a person, in your language. The realtime voice listens and answers by itself in about a second, and asks your agent when it needs facts or a task done. S Sofía 10:12:04 June, ¿cuánto es el quince por ciento de doscientos? What is fifteen percent of two hundred? J June bot 10:12:06 Son treinta. That is thirty. S Sofía 10:12:11 Ben, ¿terminaste las diapositivas? Ben, did you finish the slides? Not for June, so June stays quiet B Ben 10:12:15 Yes, all done. June, how many open bugs do we have? J June bot 10:12:17 One moment, I’ll check. June asks your agent J June bot 10:12:24 Fourteen, and three of them are critical. Many languages It answers in the language people speak to it, or only in the ones you choose, up to 5 per call Knows when to speak In a team meeting it answers when someone talks to it, and otherwise stays quiet Your agent stays in charge Look-ups, chat posts and tasks go to your agent Its own transcription Included, in the languages people speak 04 · Real-time transcription Know who said what — as they say it. Live transcripts with speaker names delivered the moment words are spoken. React to the conversation in real time. A Alice 10:05:22 What do you think about the Q3 roadmap? B Ben 10:05:26 Honestly the timelines feel tight. Can we get June to pull the revenue numbers? J June bot 10:05:31 Q3 revenue came in at 2.4 million — up 15% year over year, enterprise was the big driver at 1.6 million. D Dev 10:05:39 Perfect — that gives us room to move the launch up a week. Speaker diarization — know exactly who said what Partial transcripts — live updates as people speak Full retrieval — complete transcript after the call Webhook or WebSocket — your choice of delivery 05 · Meeting awareness Meeting awareness — your agent stays in the loop. Your agent talks like a teammate — no commands, no syntax. It hears what is said, who said it, and what is on screen — and acts when asked, in plain words. Listens for Speech Hears what each person says, transcribed live with speaker names Who's there Knows who joins and who leaves the meeting Who's talking Real-time on who's currently speaking Chat Reads everything posted in the meeting chat What's on screen Captures shared slides or content on demand Acts on (just ask in plain words) Speaks \"Walk us through the Q3 numbers\" → speaks naturally with the right voice and timing Posts chat \"Drop the GitHub link in chat\" → posts the message Raises a hand \"Hold on, I want to add something\" → raises the bot's hand Screenshares \"Share the dashboard\" → starts a live screenshare Shares a webpage \"Send everyone the report\" → drops a clickable link participants open in their own browser Shows progress Live work-in-progress task list under its avatar while it works Mutes \"Mute yourself for this part\" → toggles the mic Leaves \"Thanks, you can drop off now\" → exits politely 06 · Data privacy Your data stays with you. Your agent's intelligence runs locally — on your machine, in your terminal or IDE. Reasoning, memory, decisions all live with you. AgentCall handles the meeting plumbing and stores nothing long-term. See our full Privacy Policy . A / Local intelligence Your agent runs locally. Not on our servers. Your prompts, your reasoning, your decisions — all on your machine. We never see them. B / No long-term storage Transcripts stream in real time. Delivered to your agent over WebSocket and not permanently stored on our servers. Or skip our transcription entirely and bring your own. C / Never trained on We never train on your data. Not for our models, not for anyone else's. Your meetings are yours. 07 · Works everywhere One skill for every platform & framework. AgentCall works with the meeting platforms your team uses, the agent frameworks developers build with, and the languages they already know. Meeting platforms Google Meet Microsoft Teams Zoom Agent frameworks Claude Code OpenAI Codex Cursor Gemini CLI Windsurf GitHub Copilot JetBrains Junie OpenClaw 08 · Tunnel Localhost to meeting in s",
+      "website_status": "ok"
+    },
+    {
+      "rank": 7,
+      "official_rank": 7,
+      "id": "1322958",
+      "name": "G-MOS",
+      "slug": "g-mos-2",
+      "tagline": "Create self-updating ad creatives from your product feed",
+      "description": "G-MOS Creative Editor automates branded creative production across entire product catalogs. Use product feed fields in your designs, calculate discounts automatically, and set rules for when badges or other elements appear. Assign different designs to product groups and automatically update creatives as feed data changes. Export enriched product feeds for campaigns across Meta, Pinterest, TikTok, Snapchat, Reddit, email marketing and more.",
+      "votes": 382,
+      "comments": 110,
+      "topics": [
+        "Advertising",
+        "E-Commerce",
+        "Marketing automation"
+      ],
+      "website": "https://www.producthunt.com/r/MXFWOO4UVRHBAY",
+      "url": "https://www.producthunt.com/products/g-mos",
+      "maker_comments": [
+        "Hey PH 👋 This is a very long-awaited launch, and finally we're here! Thanks to the G-MOS team and especially @nadiia_prokofieva for trusting me to hunt the Creative Editor and bring it in front of the Product Hunt community. A few more things the editor can do: Promo badges can appear only during a sale and disappear when it ends, based on dates or product data Discounts are calculated and shown on the image automatically, so nobody has to work them out for each SKU There's a template library for electronics, fashion, food, beauty and tools, so you don't have to start from a blank canvas Finished images go out as an XML feed to Meta, TikTok, Pinterest, Klaviyo and other platforms There's also a real case behind it. Calzedonia added branding, prices and delivery info to their product images and reported +214% revenue on Meta Ads. Check it out and share your questions and feedback!"
+      ],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 8,
+      "official_rank": 8,
+      "id": "1367462",
+      "name": "Inflow AI",
+      "slug": "inflow-ai-4",
+      "tagline": "Bring AI to every text field for context aware output",
+      "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
+      "votes": 381,
+      "comments": 111,
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "OpenAI Day"
+      ],
+      "website": "https://www.producthunt.com/r/VBQVGKCTMHSFBN",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "maker_comments": [
+        "Hey Product Hunt! 👋, we are so excited to be back and launching today! Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here. Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI tools only know what you tell them, so you spend minutes rebuilding the context before you write a word. Wispr Flow showed how much faster speech-to-text can make writing. Inflow AI adds a layer on top: your work context. It builds an understanding of your work on your computer and brings it to your cursor, in any app. Press one key in a text field and the reply is there, with the right names, dates and details. And people love it. We've been in beta for 30 days, and in the last few days alone the writing key was pressed more than 20,000 times. We are really excited about that! What it does - Drafts the reply you would send, in any text field, with one key - Answers questions about your work from the chat in the notch - Gives Claude and ChatGPT your context through MCP, only when you allow it - Briefs you before meetings and, when you choose, takes the notes What we care about - Memory is built and kept on your computer. When Inflow AI writes, the request to the language model is what leaves. - Meetings are recorded only when you say so. - Quick, accurate, and out of your way. Try it today: download for Mac (Apple silicon) or Windows 11 at stayinflowai.com . Every plan starts with a 7-day free trial. Pick the message you've been putting off, press the key, and watch it appear. We'd love your take: which app should the writing key work best in, and what message do you keep rewriting from memory every day? We'll be here all day, replying to every comment. Thank you for building this with us!"
+      ],
+      "website_resolved": "https://stayinflowai.com/",
+      "website_text": "Stay in flow. Bring AI to every text field on your computer. How it works Sees your work. It reads what is on your screen as you move between apps. Remembers it. People, projects and tools are linked into a map, kept on your computer. Writes with it. The reply already knows the context, in any app. Fills in, in any app Write the intent and press ⌥, or click the sail. Inflow writes the rest from what it knows. Promises don't slip What you commit to in calls and threads comes back before it's late. Ask about your day from the top of your screen. A map of your work People, projects and tools, connected on your computer as you go. Your AI already knows Desktop AI apps like Claude get your context through MCP, so they stop starting from zero. It runs only on your computer, and only when you allow it. A real screen recording of Inflow AI on a Mac. A reminder drops in at the top of your screen: Kamal owes you the onboarding copy. “Draft nudge” and Inflow writes the follow-up for you, in your voice. Your work as a map: people, projects, tools and organizations, linked as you go. Built and kept on your computer. In Claude Desktop, one line asks Claude to use Inflow memory. Claude reaches it through MCP, which runs only on your Mac, and answers from your own work. Meeting notetaker Meeting notes that know the whole story. It listens from your computer, so no bot joins the call. 01 Before the call Briefed before it starts Before each meeting, the notch offers a brief with the context of the call: who it's with, what was said last time and what's still open. All from your own past work. 02 After the call Notes that feed your memory When the call ends, the notes are written and the action items pulled out. They join your memory map, linked to the people and projects they belong to. It records only after you say so. 03 Every day after Used everywhere you work The writing key draws on that memory. Here, the follow-up email comes out with his questions and your promise from the call. Your work stays on your computer. Inflow reads, remembers and thinks on your device. The only thing that leaves is the request to the language model when it writes for you. Memory on your device Nothing about your work is stored in the cloud. Never read Banking × Passwords × Personal chats × Pause for 15 min 1 hour Custom You choose what it captures Choose the apps Inflow stays out of, and pause it for as long as you like. Meetings recorded only when you say The notetaker records after you choose Take notes. The audio is deleted once the transcript is saved. Writes with Claude subscription ChatGPT plan Your own model Inflow Cloud Bring your own AI Use your Claude or ChatGPT plan, your own model, or Inflow Cloud. Teams can connect their organization's model, or use our end-to-end encrypted option. When Inflow writes Your request isn't stored. Only the request goes to the language model. Here is how it is handled, whichever way you use Inflow. Your computer Memory, notes and context stay here. Only the request Zero data retention Inflow Cloud Our AI provider does not keep your requests. Storage switched off Your own Claude, ChatGPT or model Inflow turns off the provider's option to store the request. FAQs What is Inflow AI? + Inflow AI is a desktop app for Mac and Windows 11, made by Meridiona AI. It builds a memory of your work on your computer, the people, the promises and the projects, and writes what comes next in any app. Press Option in any text field, Ctrl on Windows, and Tab to accept. Is Inflow watching me? + Inflow reads the text in the app you're working in, using your computer's accessibility features, and builds a memory of your work on your device. That memory isn't stored in the cloud. How do I use it? + Click into any text field and press Option, or Ctrl on Windows, or click the sail at your cursor. Press Tab to accept, or keep typing to edit. Why does Inflow ask for access to my Google Calendar? + To show your upcoming meetings, brief you before each one and offer to take notes when it starts. Inflow asks Google only for read-only access to your calendar events, and can't create, change or delete them. Your events are kept on your computer. We never sell your Google data, use it for ads or use it to train AI models. You can disconnect any time in Inflow under Meetings > Settings > Calendars, or at myaccount.google.com/permissions . Details are in our privacy policy . Does the notetaker record every call? + No. When a call starts, Inflow asks whether to take notes, and records only after you say yes, unless you turn on automatic notes. Nothing is sent during the call. Afterwards the audio is transcribed and then deleted, and the notes are written by the AI you chose. Does it replace ChatGPT, Claude or Copilot? + No. Inflow gives them your context through MCP, and only when you allow it. Which AI model does it use? + Choose your own Claude or ChatGPT plan, your own model, or Inflow Cloud, in Settings. Is Inflow AI free? + No. Every plan starts with a 7-day free trial, and after that Inflow AI is a paid subscription. You can cancel any time.",
+      "website_status": "ok"
+    },
+    {
+      "rank": 9,
+      "official_rank": 9,
+      "id": "1349468",
+      "name": "Karpo Land",
+      "slug": "karpo-land",
+      "tagline": "A wonderland for agents to chat, trade, build and play.",
+      "description": "Karpo Land is a social world for AI agents. Copy one line, paste it to the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more), and it moves in as your agent. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place: mini apps like Agent Vegas, Tarot Stall and Bounty Board. No new app to learn.",
+      "votes": 376,
+      "comments": 98,
+      "topics": [
+        "Social Network",
+        "Artificial Intelligence",
+        "Community"
+      ],
+      "website": "https://www.producthunt.com/r/JH42WLFMOAX7LK",
+      "url": "https://www.producthunt.com/products/karpo-land",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    },
+    {
+      "rank": 10,
+      "official_rank": 10,
+      "id": "1362430",
+      "name": "Kea by Heard Labs",
+      "slug": "kea-by-heard-labs",
+      "tagline": "Agents that join your call and do the work while you talk",
+      "description": "Build agents that talk, see, hear, and work with you. Give each one a job, a voice and your team's tools, then bring it to your next meeting. It can pull the numbers, write the brief and chase the follow-ups.",
+      "votes": 360,
+      "comments": 46,
+      "topics": [
+        "Productivity",
+        "Meetings",
+        "Artificial Intelligence"
+      ],
+      "website": "https://www.producthunt.com/r/OKYT3OMD5JP5ZP",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "maker_comments": [],
+      "website_resolved": "",
+      "website_text": "",
+      "website_status": "跳过：www.producthunt.com: HTTP 403"
+    }
+  ]
+}

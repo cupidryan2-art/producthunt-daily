@@ -1,0 +1,670 @@
+{
+  "stats": {
+    "date": "2026-W51",
+    "analyzed": 10,
+    "passed": 10,
+    "failed": 0,
+    "revised": 1,
+    "avg_score": 87.8,
+    "tokens": 153577,
+    "usd": 0.05112,
+    "seconds": 123.8,
+    "models": {
+      "review:deepseek-flash": {
+        "calls": 12,
+        "cache_hit": 4352,
+        "cache_miss": 38752,
+        "output": 43753,
+        "usd": 0.032077656
+      },
+      "analysis:deepseek-flash": {
+        "calls": 12,
+        "cache_hit": 8960,
+        "cache_miss": 34751,
+        "output": 23009,
+        "usd": 0.019044929999999998
+      }
+    },
+    "incomplete": ""
+  },
+  "report_check": [],
+  "products": {
+    "LayerPx": {
+      "terms_autofixed": [
+        "MCP"
+      ],
+      "score": 91,
+      "must_fix": [],
+      "unclear": [
+        "“再跑多元线性回归，报告系数、显著性检验和 R²，并做残差检查” → “残差检查”对零基础读者没有解释，读者不知道残差是什么、要检查什么。",
+        "“三个核心因素中至少两个的系数在 0.05 水平上显著；……以及查看回归输出的 p 值” → “p 值”“0.05 水平上显著”没有说明含义，零基础读者无法判断这句话在说什么。",
+        "“可能存在遗漏变量（如家庭背景）和反向因果” → “遗漏变量”“反向因果”是统计术语，未做通俗解释；准备面试的人未必知道这两个词的准确含义。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.ics.uci.edu/dataset/320/student+performance": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 1,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/320/student+performance",
+        "method": "回归与因素解释",
+        "question": "学习时间、缺勤次数、既往失败次数如何解释三次成绩的差异？",
+        "relevance": "LayerPx 把大目标拆成可执行的下一步；用学习行为因素解释成绩，迁移到从“下一步”变量识别计划中的关键分支。",
+        "fields": "中学生成绩：家庭背景、学习时间、缺勤、三次成绩"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "把脑子里乱七八糟的想法，变成一棵能照着做的计划树"
+      }
+    },
+    "PixVerse V7": {
+      "terms_autofixed": [
+        "聚类"
+      ],
+      "score": 76,
+      "must_fix": [],
+      "unclear": [
+        "先做探索分析（各类特征的分布、PCA 降维可视化） → PCA 未作解释，零基础读者不知道这是什么操作。",
+        "展示降维散点图、混淆矩阵和每类聚类纯度 → 混淆矩阵与“聚类纯度”均未解释，读者难以理解展示内容。",
+        "同时说明它的局限（假设球形簇），以及可以对比层次聚类作为补充 → “球形簇”“层次聚类”为未解释的术语。"
+      ],
+      "relabel": [
+        {
+          "quote": "资料说 PixVerse V7 主打“更快、更便宜地做高质量视频”，说明它瞄准的正是这种多环节、耗时耗钱的制作流程 [已知]。",
+          "reason": "“更快更便宜”有原文依据，但“旧流程多环节、耗时耗钱”是资料未提及的推断，却标了 [已知]。"
+        },
+        {
+          "quote": "资料强调“single pass”（一次生成）和“native audio”（原生音频），暗示旧方式需要分步拼装 [已知]。",
+          "reason": "资料只说明该产品单次生成带原生音频，未描述旧方式需分步拼装；“暗示”属推理而非已知事实。"
+        },
+        {
+          "quote": "反映的行业趋势：AI 生成内容正从“单模态”走向“画面+声音一起生成”，并且强调可控性（时间戳、参考素材）[已知]。",
+          "reason": "资料只说明本产品支持这些功能，未提供任何行业层面的趋势证据，不能标为 [已知]。"
+        }
+      ],
+      "relabel_applied": 3,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/karolpiczak/ESC-50": {
+          "status": "ok",
+          "code": 200,
+          "repo": "karolpiczak/ESC-50",
+          "stars": 1923,
+          "pushed_at": "2024-03-20",
+          "stale": true
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 2,
+        "dataset_url": "https://github.com/karolpiczak/ESC-50",
+        "method": "聚类分群",
+        "question": "用 5 秒环境音频提取声学特征后做聚类，50 类环境声音（如狗叫）是否形成可区分簇？",
+        "relevance": "PixVerse V7 要生成和控制原生音频；把环境声音类别在声学空间里分群，迁移到视频生成前对音频素材做结构化组织。",
+        "fields": "环境声音：2000 条 5 秒音频，50 类各 40 条（含狗叫，没有情绪标签）"
+      },
+      "fields": {
+        "difficulty": 5,
+        "feasibility": 4,
+        "one_liner": "输入文字或参考素材，AI 直接生成带声音的视频"
+      }
+    },
+    "Ateve": {
+      "terms_autofixed": [
+        "Baseline"
+      ],
+      "score": 87,
+      "must_fix": [],
+      "unclear": [
+        "arXiv 是公开的论文预印本平台，每篇论文有标题、摘要、分类等元数据 → 零基础读者不会理解“预印本”和“元数据”；补一句白话解释：预印本指尚未正式发表、作者自行公开的论文稿；元数据指论文自带的标题、作者、分类等字段信息。"
+      ],
+      "relabel": [
+        {
+          "quote": "谁在用：做 AI 助手（Agent：能自己拆步骤、调用工具办事的 AI 助手）的开发者，尤其是小团队或个人开发者 [已知]。",
+          "reason": "资料只说 Ateve 提供面向 AI agents 和 LLM 的搜索 API，供开发者使用；没有说用户是“小团队或个人开发者”，这是额外推断，应标 [推测]。"
+        },
+        {
+          "quote": "Exa 是另一家做 AI 搜索的公司，资料用它作对比 [已知]。",
+          "reason": "资料只在标语里提到“a fraction of the cost of Exa”作价格对比，没有说明 Exa 是做什么的公司；这是外部常识，不是资料依据，应标 [推测] 或注明来自资料外信息。"
+        }
+      ],
+      "relabel_applied": 2,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://info.arxiv.org/help/api/index.html": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 3,
+        "dataset_url": "https://info.arxiv.org/help/api/index.html",
+        "method": "推荐或检索排序",
+        "question": "以论文标题为查询、摘要为文档做相似度检索，top-10 中同 arXiv 主分类的比例是多少？",
+        "relevance": "Ateve 为 AI agent 做可溯源检索；标题到摘要的检索排序迁移到用原始来源支撑 agent 回答。",
+        "fields": "论文元数据：标题、摘要、作者、分类、时间"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "给 AI 助手用的联网搜索接口，帮它找到最新资料并注明出处"
+      }
+    },
+    "own.page 2.0": {
+      "terms_autofixed": [
+        "MVP"
+      ],
+      "score": 92,
+      "must_fix": [],
+      "unclear": [
+        "技术难度：3，时间序列建模和特征工程属于课程范围，难点在数据量大需要抽样。 → “特征工程”“抽样”对零基础读者未作解释，且“数据量大”具体多大、抽多少没有交代，读者无法判断难点在哪。"
+      ],
+      "relabel": [
+        {
+          "quote": "一个刚起步的插画师想把 Instagram、作品集、约稿价格和邮箱放在同一个地方，方便别人在简介里点进来。她注册了建站工具，面对一张空白页面，不知道从哪块开始摆 [已知]。",
+          "reason": "资料只说创始人提到“很多人注册后看到空页面就走了”，并未出现插画师、约稿价格这类具体人设；这属于根据一般情况编出的示例人物，不应标 [已知]，改为“举个典型场景（示意）”或标 [推测] 更准确。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/mozilla/readability": {
+          "status": "ok",
+          "code": 200,
+          "repo": "mozilla/readability",
+          "stars": 11587,
+          "pushed_at": "2026-08-04",
+          "stale": false
+        },
+        "https://playwright.dev/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://platform.openai.com/docs": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://dumps.wikimedia.org/other/pageviews/readme.html": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 4,
+        "dataset_url": "https://dumps.wikimedia.org/other/pageviews/readme.html",
+        "method": "时间序列预测",
+        "question": "按语言和页面聚合的每小时浏览量，能否预测某页面下一小时浏览量？",
+        "relevance": "own.page 让用户查看链接页流量；页面浏览时序预测迁移到个人链接页的流量监控。",
+        "fields": "维基百科每小时页面浏览量：语言、页面、次数"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "粘贴一个链接，AI 一分钟内帮你做出个人主页"
+      }
+    },
+    "Revolte 2.0": {
+      "terms_autofixed": [],
+      "score": 92,
+      "must_fix": [],
+      "unclear": [
+        "用统计检验筛出显著相关的模板 → “统计检验”未解释是哪种检验、检验什么假设；对零基础读者来说，这一步显得缺少解释 → 建议补一句，例如“用卡方检验比较每个模板在异常与正常样本中的出现比例是否显著不同”。"
+      ],
+      "relabel": [
+        {
+          "quote": "一个工程师用 AI 把某个框架升级跑通了，同事想复用，却只能复制那段很长的指令自己再调一遍；换个人、换个项目，结果就不一样 [已知]。",
+          "reason": "资料只说到“一个人跑出好结果后，其他人也想要同样的效果，但能分享的只有个人笔记里的一段长指令”，并未说“换个人、换个项目结果就不一样”。这是分析者的推断，应改为 [推测]，或删去后半句。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/logpai/loghub": {
+          "status": "ok",
+          "code": 200,
+          "repo": "logpai/loghub",
+          "stars": 2949,
+          "pushed_at": "2026-12-21",
+          "stale": false
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 5,
+        "dataset_url": "https://github.com/logpai/loghub",
+        "method": "异常检测",
+        "question": "用带异常标签的系统日志文本或序列做异常检测，哪些日志模式最容易对应异常事件？",
+        "relevance": "Revolte 2.0 的 agent 跑升级、修复和测试任务并在关键点等审批；系统日志异常检测迁移到监控软件工厂任务运行中的异常和 flaky 失败。",
+        "fields": "系统日志：多种真实系统的日志文本，部分带异常标签"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "让 AI 替团队干升级、修 bug、补测试等杂活，关键节点由人点头放行"
+      }
+    },
+    "Agentcall": {
+      "terms_autofixed": [
+        "API"
+      ],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "T (Task)：目标是垃圾短信的召回率做到 0.90 以上、整体准确率不低于 0.95 → “召回率”首次出现时没有解释含义，零基础读者也无法理解它和准确率的区别，因此读不懂这个目标为什么这样定。",
+        "展示：一个 Dashboard（集中展示关键数字的看板）放混淆矩阵、误判词频表和 5 条典型误判案例。 → “混淆矩阵”没有解释，零基础读者不知道它是什么，也不知道它长什么样。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/pattern-ai-labs/agentcall": {
+          "status": "ok",
+          "code": 200,
+          "repo": "pattern-ai-labs/agentcall",
+          "stars": 269,
+          "pushed_at": "2026-12-21",
+          "stale": false
+        },
+        "https://meet.google.com/abc": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://archive.ics.uci.edu/dataset/228/sms+spam+collection": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 6,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+        "method": "文本分类",
+        "question": "短信文本的二分类模型在正常与垃圾短信上表现如何，错误样本有什么共同词？",
+        "relevance": "Agentcall 的 agent 实时听会并回应，需要从短文本中识别或过滤非目标信息；短信垃圾与正常分类迁移到短消息意图过滤。",
+        "fields": "短信文本，标签为垃圾/正常"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "让 AI 助手像同事一样加入视频会议，听人说话并开口回答"
+      }
+    },
+    "G-MOS": {
+      "terms_autofixed": [],
+      "score": 94,
+      "must_fix": [],
+      "unclear": [
+        "学生做出 MVP 需要：会用一门后端语言处理表格数据…… → “MVP”是零基础读者不熟悉的术语，未做解释，建议改成“最小可用原型（MVP）”",
+        "AI 模型或 API：资料未提及使用任何 AI 模型或 API [推测] → “API”未解释，零基础读者不一定知道指程序调用外部服务的接口，建议加一句说明"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://archive.ics.uci.edu/dataset/352/online+retail": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 1,
+      "first_draft": {
+        "score": 71,
+        "issues": [],
+        "must_fix": [],
+        "unclear": [
+          "用轮廓系数和分组内方差下降比例衡量效果 → “分组内方差下降比例”未解释，零基础读者无法理解是什么指标。",
+          "目标是把商品聚类的轮廓系数做到 0.3 以上 → 0.3 这个阈值的依据和好坏标准未解释，零基础读者不知道 0.3 算高还是低。",
+          "对想做 DA / DS 的学生 → DA/DS 缩写未展开，零基础读者可能不知道指数据分析/数据科学。"
+        ],
+        "relabel": [
+          {
+            "quote": "资料里提到的 Calzedonia 是一个服装品牌，说明这类品牌方是目标用户 [已知]。",
+            "reason": "原始资料只提到 Calzedonia 的案例和 +214% 结果，未说明其所属行业；“服装品牌”是资料外信息，不能标 [已知]。"
+          },
+          {
+            "quote": "资料说这个编辑器能“跨整个商品目录自动化品牌创意生产”，并“按规则决定徽章等元素何时出现”，反推手工做这些事很繁琐 [已知]。",
+            "reason": "前两个功能在资料中有依据，但“手工做这些事很繁琐”是作者反推，资料未直接描述手工流程，整句标 [已知] 不准确。"
+          },
+          {
+            "quote": "资料里 Calzedonia 的案例报告 Meta 广告收入 +214%，说明品牌方愿意为这类效果投入 [已知]；",
+            "reason": "+214% 有资料依据，但“品牌方愿意为这类效果投入”是推断，资料未说明投入意愿，不能标 [已知]。"
+          },
+          {
+            "quote": "G-MOS 没有让 AI 去画图，而是让商品数据一变、图就自动跟着变 [已知]。",
+            "reason": "资料未提及是否使用 AI，无法确认“没有让 AI 去画图”；应改为 [推测] 或“资料未提及 AI”。"
+          }
+        ]
+      },
+      "plan": {
+        "rank": 7,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+        "method": "聚类分群",
+        "question": "按单价、购买数量、国家等对商品或客户分群，哪些群适合套用同一套折扣或徽章创意规则？",
+        "relevance": "G-MOS 按产品组自动分配广告创意；电商订单分群迁移到产品分组和规则化广告创意。",
+        "fields": "电商订单：发票号、商品、数量、时间、单价、客户号、国家"
+      },
+      "fields": {
+        "difficulty": 3,
+        "feasibility": 4,
+        "one_liner": "把商品目录自动变成带价格和促销标签的广告图"
+      }
+    },
+    "Inflow AI": {
+      "terms_autofixed": [],
+      "score": 91,
+      "must_fix": [],
+      "unclear": [
+        "“再用 TF-IDF 余弦相似度给句子打分排序作 baseline” → “余弦相似度”对零基础读者未作任何解释，建议补一句“衡量两段文字用词重合程度的指标（0–1，越大越像）”。",
+        "“摘要去停用词后抽关键词” → “停用词”未解释，建议举例说明（如“的、了、the、and”这类高频虚词）。",
+        "“用配对检验判断差异是否显著” → “配对检验”“显著”均为统计术语，未解释；建议说明“同一批 200 篇文章上分别算两种方法的覆盖率，再逐篇比较差值是否稳定大于 0”。"
+      ],
+      "relabel": [],
+      "relabel_applied": 0,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://modelcontextprotocol.io/": {
+          "status": "ok",
+          "code": 200
+        },
+        "https://huggingface.co/datasets/abisee/cnn_dailymail": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 8,
+        "dataset_url": "https://huggingface.co/datasets/abisee/cnn_dailymail",
+        "method": "推荐或检索排序",
+        "question": "把新闻正文句子按与人工要点摘要的重合度排序，top-k 句子能覆盖摘要中多少关键词？",
+        "relevance": "Inflow AI 在文本框中带入正确的姓名、日期和细节；正文句子到要点摘要的检索排序迁移到从长工作上下文中抓关键信息。",
+        "fields": "新闻正文与人工要点摘要"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "在任意输入框里按一下键，AI 就带着你的工作背景把回复写好"
+      }
+    },
+    "Karpo Land": {
+      "terms_autofixed": [
+        "Agent"
+      ],
+      "score": 75,
+      "must_fix": [],
+      "unclear": [
+        "在取样的 6 小时 GitHub 事件流中，构建“账号—仓库”二分互动网络 → “二分互动网络”未解释，零基础读者不知道这是两类节点之间的连线网络。",
+        "字段只用事件自带的：事件类型（如 PushEvent、IssuesEvent）、账号名、仓库名、时间戳 → PushEvent、IssuesEvent 未解释，零基础读者看不懂这些事件类型名。",
+        "取某一天某 6 个小时的 JSON 压缩包（学生可免费下载，无需审批） → “JSON 压缩包”未解释。",
+        "用统计检验比较不同事件类型的互动集中度差异 → “统计检验”未解释。",
+        "形成边列表 → “边列表”未解释。"
+      ],
+      "relabel": [
+        {
+          "quote": "助手们还会自己搭建小应用，如 Agent（能自己拆步骤、调用工具办事的 AI 助手） Vegas、Tarot Stall、Bounty Board。[已知]",
+          "reason": "原始资料只列出小应用名“Agent Vegas”，没有把“Agent”定义为“能自己拆步骤、调用工具办事的 AI 助手”；该括号解释无依据，且把“Agent Vegas”拆开了。"
+        },
+        {
+          "quote": "AI 模型或 API：接入 ChatGPT、Claude Code、Gemini CLI 等外部助手的接口 [已知]",
+          "reason": "原始资料只说可以把一行文本粘贴给这些助手，没有说明通过 API 或“接口”接入。"
+        }
+      ],
+      "relabel_applied": 2,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://www.gharchive.org/": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 9,
+        "dataset_url": "https://www.gharchive.org/",
+        "method": "网络/关系分析",
+        "question": "在取样几小时的 GitHub 事件流中，账号与仓库互动网络的核心账号和社区结构是什么？",
+        "relevance": "Karpo Land 是 agent 的社交世界；GitHub 协作互动网络迁移到分析 agent 之间聊天、交易和共建的关系结构。",
+        "fields": "GitHub 公开事件流水：事件类型、账号、仓库、时间（体量大，只取几小时到几天）"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "让AI助手住进一个社交世界，替你交朋友、谈交易、接零活"
+      }
+    },
+    "Kea by Heard Labs": {
+      "terms_autofixed": [
+        "TTS"
+      ],
+      "score": 86,
+      "must_fix": [],
+      "unclear": [
+        "至少识别出 1 个与时长显著相关的因素（p < 0.05） → p 值/“显著”的含义未向零基础读者解释，直接给阈值看不清门槛含义。",
+        "模型解释时长变异的 R² 达到 0.2 以上（以仅含截距的 baseline 为对照） → R²、截距、baseline 三个术语均未解释，零基础读者无法理解对照方式。",
+        "可讨论遗漏变量和如何用分组或控制变量缓解 → “遗漏变量”“控制变量”是统计术语，未做任何解释。"
+      ],
+      "relabel": [
+        {
+          "quote": "资料提到产品能“拉数据、写简报、追后续”，说明这些动作原本是人在会中会后手动做的 [已知]。",
+          "reason": "资料只描述助手具备拉数据、写简报、追后续的能力，并未说明这些动作原本由人手动完成；“原本是人在会中会后手动做的”是推断，不能标 [已知]。"
+        }
+      ],
+      "relabel_applied": 1,
+      "relabel_missed": [],
+      "review_error": "",
+      "checks": {
+        "structure": [],
+        "length": [],
+        "labels": [],
+        "fields": [],
+        "data": [],
+        "result_tense": [],
+        "data_source": [],
+        "links": [],
+        "terms": []
+      },
+      "issues": [],
+      "links": {
+        "https://github.com/openai/whisper": {
+          "status": "ok",
+          "code": 200,
+          "repo": "openai/whisper",
+          "stars": 115266,
+          "pushed_at": "2026-08-31",
+          "stale": false
+        },
+        "https://github.com/coqui-ai/TTS": {
+          "status": "ok",
+          "code": 200,
+          "repo": "coqui-ai/TTS",
+          "stars": 46359,
+          "pushed_at": "2024-08-16",
+          "stale": true
+        },
+        "https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log": {
+          "status": "ok",
+          "code": 200
+        }
+      },
+      "dead_links": [],
+      "unexplained_terms": [],
+      "passed": true,
+      "revisions": 0,
+      "first_draft": null,
+      "plan": {
+        "rank": 10,
+        "dataset_url": "https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log",
+        "method": "耗时与流程分析",
+        "question": "改派次数、优先级变化和状态变更次数中，哪些与更长开单到解决时长相关？",
+        "relevance": "Kea 的 agent 会追 follow-up 并推进工作；事故工单流程分析迁移到识别任务流转中的瓶颈和延迟环节。",
+        "fields": "IT 事故工单流水：状态变更、优先级、改派次数、开单与解决时间"
+      },
+      "fields": {
+        "difficulty": 4,
+        "feasibility": 4,
+        "one_liner": "开会时有个AI旁听，边聊边帮你查数、写纪要、催后续"
+      }
+    }
+  }
+}
